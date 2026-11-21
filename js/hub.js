@@ -190,7 +190,7 @@
 
   function copyEmail() {
     var src = document.getElementById('email-str');
-    var email = src ? (src.getAttribute('data-email') || src.textContent.trim()) : 'info@skomina.si';
+    var email = src ? (src.getAttribute('data-email') || src.textContent.trim()) : 'domen@skomina.si';
     if (!email) return;
     writeClipboard(email).then(function (ok) {
       if (ok) flashCopyButton();
