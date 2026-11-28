@@ -7,8 +7,9 @@
   var LIVE_DELAY_MS = 50;
 
   var SL = Object.freeze({
-    docTitle: 'Domen Skomina, spletni razvijalec & študent računalništva | skomina.si',
-    docDesc: 'Domen Skomina, študent računalništva in neodvisni spletni razvijalec. Vstopna točka za portfolio in kontakt.',
+    docTitle: 'Domen Skomina | spletni razvijalec in študent računalništva',
+    docDesc: 'Domen Skomina je študent računalništva na FRI in samostojni spletni razvijalec iz Slovenije. Povezave do portfolia, GitHuba in e-pošte.',
+    ogAlt: 'Naslovnica skomina.si: Domen Skomina, študent računalništva in samostojni spletni razvijalec',
     statusAvailable: 'Odprt za projekte',
     location: 'Ljubljana & Nova Gorica, Slovenija',
     tagline: 'Študent računalništva (FRI) & samostojni spletni razvijalec. Gradim hitre, dovršene in zanesljive digitalne rešitve.',
@@ -33,8 +34,9 @@
   });
 
   var EN = Object.freeze({
-    docTitle: 'Domen Skomina, Web Developer & CS Student | skomina.si',
-    docDesc: 'Domen Skomina, Computer Science student and independent web developer. Gateway to portfolio and direct contact.',
+    docTitle: 'Domen Skomina | Web Developer & Computer Science Student',
+    docDesc: 'Domen Skomina, Computer Science student at FRI and independent web developer from Slovenia. Links to portfolio, GitHub and email.',
+    ogAlt: 'The skomina.si home page: Domen Skomina, Computer Science student and independent web developer',
     statusAvailable: 'Available for projects',
     location: 'Ljubljana & Nova Gorica, Slovenia',
     tagline: 'Computer Science student (FRI) & independent web developer building fast, modern, and reliable digital solutions.',
@@ -107,10 +109,12 @@
     document.title = data.docTitle;
     setMeta('meta[name="description"]', 'content', data.docDesc);
     setMeta('meta[property="og:locale"]', 'content', LOCALES[lang]);
-    setMeta('meta[property="og:title"]', 'content', data.docTitle.replace(/ \| skomina\.si$/, ''));
+    setMeta('meta[property="og:title"]', 'content', data.docTitle);
     setMeta('meta[property="og:description"]', 'content', data.docDesc);
-    setMeta('meta[name="twitter:title"]', 'content', data.docTitle.replace(/ \| skomina\.si$/, ''));
+    setMeta('meta[name="twitter:title"]', 'content', data.docTitle);
     setMeta('meta[name="twitter:description"]', 'content', data.docDesc);
+    setMeta('meta[property="og:image:alt"]', 'content', data.ogAlt);
+    setMeta('meta[name="twitter:image:alt"]', 'content', data.ogAlt);
   }
 
   function applyButtons(lang) {
