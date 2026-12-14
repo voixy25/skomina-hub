@@ -1,4 +1,4 @@
-# SEO, GEO in Google AI optimizacija spletnih strani
+# Digitalni marketing, SEO, GEO in Google AI optimizacija
 
 Kako delujeta klasični SEO in GEO optimizacija za Google AI ter zakaj sta tehnična podlaga in jasna vsebina osnova za digitalni marketing.
 
