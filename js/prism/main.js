@@ -5,7 +5,7 @@
  * apps/docs/app/[lang]/(home)/components/prism-background. See LICENSE-vgpu.
  *
  * Pipeline per frame: pointer easing -> lamp + 72-wavelength trace (2D) ->
- * light canvas (#fx) -> WebGL2 glass (#gl) refracting it. The static image stays
+ * light canvas (#fx) -> WebGL2 glass (#gl) compositing the projected rays. The static image stays
  * visible until a complete WebGL frame has been rendered.
  */
 
@@ -15,7 +15,7 @@ import { createInteraction } from './interaction.js';
 import { measurePlacement } from './placement.js?v=20261214b';
 import { lampForIncidence, traceSpectrum } from './optics.js';
 import { createLightRenderer } from './light.js';
-import { createGlass } from './glass.js?v=20261214b';
+import { createGlass } from './glass.js?v=20261214d';
 
 const stage = document.querySelector('.art');
 const toggle = document.getElementById('motion-toggle');

@@ -82,6 +82,15 @@ vec3 sampleEnv(vec3 d) {
 }
 `;
 
+// The spectral trace already includes the camera projection and Snell's law.
+// Only studio reflections belong at the rear exit of the view ray.
+const LIGHT = `
+uniform sampler2D uLight;
+vec3 beam(vec2 uv) {
+  return srgbToLinear(clamp(texture(uLight, uv).rgb * ${LIGHT_GAIN}, 0.0, 1.0));
+}
+`;
+
 const GLASS_UNIFORMS = `
 uniform mat4 uViewProj;
 uniform vec3 uCamPos;
@@ -192,7 +201,7 @@ ${GLASS_UNIFORMS}
 uniform sampler2D uScene;
 uniform vec2 uRes;
 out vec4 outColor;
-${COLOR}${ENVIRONMENT}${FRESNEL}
+${COLOR}${ENVIRONMENT}${FRESNEL}${LIGHT}
 const float NO_EXIT = 100000.0;
 const float SURFACE_EPS = 0.0002;
 
@@ -237,7 +246,8 @@ void main() {
   }
   vec2 halfTexel = 0.5 / uRes;
   uv = clamp(uv, halfTexel, vec2(1.0) - halfTexel);
-  vec3 background = texture(uScene, uv).rgb;
+  vec4 rear = texture(uScene, uv);
+  vec3 background = rear.rgb + srgbToLinear(${BG_SRGB}) * (1.0 - rear.a);
   vec3 transmitted = valid ? background * exp(-uAbsorb * dist) : vec3(0.0);
   vec3 reflected = envRefl * uRefl;
   float grazing = pow(1.0 - facing, 1.5);
@@ -248,6 +258,7 @@ void main() {
   vec3 tint = 0.56 + 0.44*cos(5.5*normal.z + 12.0*view.y + vec3(0.,2.1,4.2));
   float bevel = 4.0*abs(normal.z)*(1.0-abs(normal.z));
   glass += (0.25 + 0.75*tint)*pow(bevel, 3.0)*0.43;
+  glass += beam(gl_FragCoord.xy / uRes);
   outColor = vec4(dither8(linearToSrgb(shoulder(glass))), 1.0);
 }
 `;
@@ -259,33 +270,16 @@ void main() {
 }
 `;
 
-/** Pass 1: hub bg screen-blended with fx light (fx is sRGB, premultiplied, flipY uploaded). */
-const BG_FRAG = `${HEADER}
-uniform sampler2D uLight;
-uniform vec2 uRes;
-out vec4 outColor;
-${COLOR}
-void main() {
-  vec4 l = texture(uLight, gl_FragCoord.xy / uRes);
-  vec3 bg = srgbToLinear(${BG_SRGB});
-  vec3 light = srgbToLinear(clamp(l.rgb * ${LIGHT_GAIN}, 0.0, 1.0));
-  outColor = vec4(1.0 - (1.0 - bg) * (1.0 - light), 1.0);
-}
-`;
-
-/** Pass 3: linear RT to sRGB screen. */
+/** Light outside the glass, fading at the artboard edges. */
 const BLIT_FRAG = `${HEADER}
-uniform sampler2D uScene;
 uniform vec2 uRes;
 out vec4 outColor;
-${COLOR}
+${COLOR}${LIGHT}
 void main() {
   vec2 uv = gl_FragCoord.xy / uRes;
   vec2 edge = min(uv, 1.0 - uv);
   float mask = smoothstep(0.0, 0.17, min(edge.x, edge.y));
-  // Extract only the light outside the prism. The glass pass supplies the solid silhouette.
-  vec3 base = srgbToLinear(${BG_SRGB});
-  vec3 glow = linearToSrgb(max(vec3(0.), (texture(uScene, uv).rgb - base)/(1. - base)));
+  vec3 glow = linearToSrgb(beam(uv));
   float alpha = max(max(glow.r, glow.g), glow.b);
   outColor = vec4(glow, alpha) * mask;
 }
@@ -296,6 +290,5 @@ export const SHADERS = Object.freeze({
   glassBackFrag: GLASS_BACK_FRAG,
   glassFrontFrag: GLASS_FRONT_FRAG,
   fullscreenVert: FULLSCREEN_VERT,
-  bgFrag: BG_FRAG,
   blitFrag: BLIT_FRAG,
 });

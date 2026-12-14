@@ -6,7 +6,7 @@
   var TOAST_MS = 1800;
 
   var SL = Object.freeze({
-    docTitle: 'Domen Skomina | spletni razvijalec in študent računalništva',
+    docTitle: 'Domen Skomina · Spletni razvijalec in študent računalništva',
     docDesc: 'Domen Skomina je študent računalništva na FRI in samostojni spletni razvijalec iz Slovenije. Portfolio, blog o spletnem razvoju in kontakt.',
     ogAlt: 'Naslovnica skomina.si: Domen Skomina, študent računalništva in samostojni spletni razvijalec',
     statusAvailable: 'Na voljo za študentsko delo',
@@ -21,7 +21,7 @@
   });
 
   var EN = Object.freeze({
-    docTitle: 'Domen Skomina | Web Developer & Computer Science Student',
+    docTitle: 'Domen Skomina · Web Developer & Computer Science Student',
     docDesc: 'Domen Skomina, Computer Science student at FRI and independent web developer from Slovenia. Portfolio, web development blog and contact.',
     ogAlt: 'The skomina.si home page: Domen Skomina, Computer Science student and independent web developer',
     statusAvailable: 'Available for student work',

@@ -4,7 +4,7 @@
  * Raw WebGL2 glass prism renderer (halo spec 5d). No dependencies.
  */
 import { prismMeshData } from './prism-mesh.js?v=20261214b';
-import { SHADERS } from './glass-shaders.js?v=20261214b';
+import { SHADERS } from './glass-shaders.js?v=20261214d';
 import { createProgram, enableFloatTargets, createRenderTarget, deleteRenderTarget } from './gl-util.js';
 
 const IOR = 1.645;
@@ -26,7 +26,6 @@ function buildResources(gl) {
   if (!probe) throw new Error('Half-float render target is not renderable');
   deleteRenderTarget(gl, probe);
   const programs = {
-    bg: createProgram(gl, SHADERS.fullscreenVert, SHADERS.bgFrag, 'bg'),
     blit: createProgram(gl, SHADERS.fullscreenVert, SHADERS.blitFrag, 'blit'),
     back: createProgram(gl, SHADERS.glassVert, SHADERS.glassBackFrag, 'glass-back'),
     front: createProgram(gl, SHADERS.glassVert, SHADERS.glassFrontFrag, 'glass-front'),
@@ -114,16 +113,10 @@ function uploadLight(gl, res, fxCanvas) {
   }
 }
 
-function passBackground(gl, res, w, h) {
-  const p = res.programs.bg;
-  gl.bindFramebuffer(gl.FRAMEBUFFER, res.target.fbo);
-  gl.useProgram(p.program);
-  gl.uniform1i(p.uniforms.uLight, 1);
-  gl.uniform2f(p.uniforms.uRes, w, h);
-  drawFullscreen(gl, res);
-}
-
 function passBack(gl, res, layout, camera) {
+  gl.bindFramebuffer(gl.FRAMEBUFFER, res.target.fbo);
+  gl.clearColor(0, 0, 0, 0);
+  gl.clear(gl.COLOR_BUFFER_BIT);
   const p = res.programs.back;
   gl.useProgram(p.program);
   setGlassUniforms(gl, p, res.mesh, camera, layout.S);
@@ -141,10 +134,8 @@ function passBlit(gl, res, w, h) {
   const p = res.programs.blit;
   gl.bindFramebuffer(gl.FRAMEBUFFER, null);
   gl.clear(gl.DEPTH_BUFFER_BIT);
-  gl.activeTexture(gl.TEXTURE0);
-  gl.bindTexture(gl.TEXTURE_2D, res.target.texture);
   gl.useProgram(p.program);
-  gl.uniform1i(p.uniforms.uScene, 0);
+  gl.uniform1i(p.uniforms.uLight, 1);
   gl.uniform2f(p.uniforms.uRes, w, h);
   drawFullscreen(gl, res);
 }
@@ -153,7 +144,10 @@ function passFront(gl, res, layout, camera, w, h) {
   const p = res.programs.front;
   gl.useProgram(p.program);
   setGlassUniforms(gl, p, res.mesh, camera, layout.S);
+  gl.activeTexture(gl.TEXTURE0);
+  gl.bindTexture(gl.TEXTURE_2D, res.target.texture);
   gl.uniform1i(p.uniforms.uScene, 0);
+  gl.uniform1i(p.uniforms.uLight, 1);
   gl.uniform2f(p.uniforms.uRes, w, h);
   gl.enable(gl.CULL_FACE);
   gl.cullFace(gl.BACK);
@@ -171,7 +165,6 @@ function renderFrame(gl, res, fxCanvas, layout, camera, w, h) {
   gl.disable(gl.DEPTH_TEST);
   gl.disable(gl.BLEND);
   uploadLight(gl, res, fxCanvas);
-  passBackground(gl, res, w, h);
   passBack(gl, res, layout, camera);
   passBlit(gl, res, w, h);
   passFront(gl, res, layout, camera, w, h);

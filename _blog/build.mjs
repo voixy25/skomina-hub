@@ -122,7 +122,7 @@ for (const post of posts) {
           dateModified: post.date,
           inLanguage: 'sl',
           wordCount: post.wordCount,
-          image: `${site}/og.png?v=20261214`,
+          image: `${site}/og.png?v=20261214d`,
           author: personRef,
           publisher: { '@id': `${site}/#person` }
         },
