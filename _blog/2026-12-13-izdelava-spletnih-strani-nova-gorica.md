@@ -16,10 +16,10 @@ Zato strani raje pišem brez težkih predlog in odvečnih knjižnic. Slike stisn
 
 ## Kako te najdejo ljudje iz Gorice in okolice
 
-Lokalna vidnost v Googlu se začne pri osnovah: jasnih naslovih, natančnem opisu storitve, delovnem času, točni lokaciji in urejenem profilu Google Business. Ko nekdo v iskalnik vpiše storitev skupaj z mestom, na primer Nova Gorica ali Gorica, Google najprej preveri, ali stran sploh jasno pove, kje deluješ in kaj ponujaš.
+Lokalna vidnost v Googlu se začne pri osnovah: jasnih naslovih, natančnem opisu storitve, delovnem času, točni lokaciji in urejenem profilu Google Business. Ko nekdo v iskalnik vpiše storitev skupaj z mestom, na primer Nova Gorica ali Gorica, Google najprej preveri, ali stran sploh jasno pove, kje deluješ in kaj ponujaš. Podrobneje o tehničnih osnovah pišem v zapisu o [SEO, GEO in Google AI optimizaciji](/blog/digitalni-marketing-seo-geo-google-ai/).
 
 ## Osebni dogovor v Novi Gorici
 
-Med tednom študiram računalništvo na UL FRI v Ljubljani, ob vikendih in praznikih pa sem v Novi Gorici. Pri novi spletni strani je včasih pol ure pogovora v živo vredno več kot dvajset elektronskih sporočil, ker se takoj dogovorimo za obseg in okvirno ceno.
+Med tednom študiram računalništvo na UL FRI v Ljubljani, ob vikendih in praznikih pa sem v Novi Gorici. Pri novi spletni strani je včasih pol ure pogovora v živo vredno več kot dvajset elektronskih sporočil, ker se takoj dogovorimo za obseg in okvirno ceno. Ko so besedila in fotografije pripravljeni, je predstavitvena stran običajno narejena v enem do treh tednih.
 
 Če razmišljaš o novi spletni strani na Goriškem, si lahko pogledaš dosedanje projekte na [portfoliu](https://portfolio.skomina.si/) ali mi pišeš na [domen@skomina.si](mailto:domen@skomina.si).

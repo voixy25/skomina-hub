@@ -31,8 +31,10 @@ for (const file of readdirSync('_blog').sort().reverse()) {
   if (!parts) throw new Error(`${file}: loči naslov, uvod in besedilo s praznimi vrsticami.`);
   const [, title, lead, body] = parts;
   const time = `<time datetime="${date}">${day.getUTCDate()}. ${day.getUTCMonth() + 1}. ${day.getUTCFullYear()}</time>`;
+  const wordCount = (lead + ' ' + body).trim().split(/\s+/).length;
   posts.push({
-    slug, time, path: `/blog/${slug}/`,
+    slug, date, time, wordCount, path: `/blog/${slug}/`,
+    rawTitle: title, rawLead: lead,
     title: escape(title), lead: escape(lead), html: marked.parse(body)
   });
 }
@@ -47,8 +49,12 @@ function list(items, heading) {
   return `<div class="posts">\n${entries.join('\n')}\n  </div>`;
 }
 
-function page(path, title, description, main, type = 'website') {
-  const values = { url: site + path, title, description, main, type };
+function jsonLd(data) {
+  return `\n  <script type="application/ld+json">${JSON.stringify(data).replaceAll('</', '<\\/')}</script>`;
+}
+
+function page(path, title, description, main, type = 'website', headExtra = '') {
+  const values = { url: site + path, title, description, main, type, headExtra };
   const output = layout.replace(/{{(\w+)}}/g, (_, key) => values[key]);
   mkdirSync('.' + path, { recursive: true });
   writeFileSync('.' + path + 'index.html', output);
@@ -62,13 +68,74 @@ for (const path of ['/blog/', ...posts.map(post => post.path)]) {
   }
 }
 
-page('/blog/', 'Blog', 'Zapisi Domna Skomine o spletnem razvoju in interaktivni grafiki.',
+const personRef = { '@type': 'Person', '@id': `${site}/#person`, name: 'Domen Skomina', url: `${site}/` };
+const blogDesc = 'Zapisi Domna Skomine o spletnem razvoju, SEO/GEO optimizaciji in interaktivni grafiki.';
+
+page('/blog/', 'Blog', blogDesc,
   `<main id="main" class="wrap archive">
     <h1>Blog</h1>
     ${list(posts, 'h2')}
-  </main>`);
+  </main>`,
+  'website',
+  jsonLd({
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Blog',
+        '@id': `${site}/blog/#blog`,
+        url: `${site}/blog/`,
+        name: 'Blog · Domen Skomina',
+        description: blogDesc,
+        inLanguage: 'sl',
+        author: personRef,
+        blogPost: posts.map(post => ({
+          '@type': 'BlogPosting',
+          '@id': `${site}${post.path}#article`,
+          url: `${site}${post.path}`,
+          headline: post.rawTitle,
+          datePublished: post.date
+        }))
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Domov', item: `${site}/` },
+          { '@type': 'ListItem', position: 2, name: 'Blog', item: `${site}/blog/` }
+        ]
+      }
+    ]
+  }));
 
 for (const post of posts) {
+  const postUrl = site + post.path;
+  const articleMeta = `\n  <meta property="article:published_time" content="${post.date}">\n  <meta property="article:author" content="Domen Skomina">` +
+    jsonLd({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'BlogPosting',
+          '@id': `${postUrl}#article`,
+          mainEntityOfPage: { '@type': 'WebPage', '@id': postUrl },
+          headline: post.rawTitle,
+          description: post.rawLead,
+          datePublished: post.date,
+          dateModified: post.date,
+          inLanguage: 'sl',
+          wordCount: post.wordCount,
+          image: `${site}/og.png?v=20261214`,
+          author: personRef,
+          publisher: { '@id': `${site}/#person` }
+        },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Domov', item: `${site}/` },
+            { '@type': 'ListItem', position: 2, name: 'Blog', item: `${site}/blog/` },
+            { '@type': 'ListItem', position: 3, name: post.rawTitle, item: postUrl }
+          ]
+        }
+      ]
+    });
   page(post.path, post.title, post.lead, `<main id="main" class="wrap reading">
     <a href="/blog/">← Blog</a>
     <article>
@@ -77,15 +144,20 @@ for (const post of posts) {
       <p class="lead">${post.lead}</p>
       ${post.html}
     </article>
-  </main>`, 'article');
+  </main>`, 'article', articleMeta);
 }
 
 writeFileSync('index.html', home.replace(region, (_, start, end) =>
   `${start}\n  ${list(posts.slice(0, 3), 'h3')}\n  ${end}`));
-const urls = ['/', '/blog/', ...posts.map(post => post.path)];
+const latestDate = posts[0]?.date;
+const sitemapEntries = [
+  { path: '/', lastmod: latestDate },
+  { path: '/blog/', lastmod: latestDate },
+  ...posts.map(post => ({ path: post.path, lastmod: post.date }))
+];
 writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(path => `  <url><loc>${site}${path}</loc></url>`).join('\n')}
+${sitemapEntries.map(({ path, lastmod }) => `  <url><loc>${site}${path}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</url>`).join('\n')}
 </urlset>
 `);
 

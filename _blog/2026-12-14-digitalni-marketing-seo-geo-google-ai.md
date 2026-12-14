@@ -18,6 +18,6 @@ V praksi to pomeni konkretna besedila brez praznih fraz. Stran naj jasno pove, k
 
 Plačani oglasi na Googlu ali družbenih omrežjih pripeljejo obisk takoj, toda delujejo samo, dokler plačuješ zanje. Če pristajalna stran ne odgovori hitro na vprašanje obiskovalca, bo strošek na povpraševanje visok.
 
-Ko sta SEO in GEO urejena, stran prinaša organski obisk tudi brez aktivnih kampanj, hkrati pa izboljša izkupiček oglasov, ker obiskovalci na njej dejansko najdejo, kar iščejo.
+Ko sta SEO in GEO urejena, stran prinaša organski obisk tudi brez aktivnih kampanj, hkrati pa izboljša izkupiček oglasov, ker obiskovalci na njej dejansko najdejo, kar iščejo. Če stran šele načrtuješ, si lahko pogledaš še kratek pregled [priprave na izdelavo nove spletne strani](/blog/izdelava-spletnih-strani-nova-gorica/).
 
 Če želiš pregled svoje strani ali potrebuješ novo z urejeno tehnično osnovo, si lahko pogledaš projekte na [portfoliu](https://portfolio.skomina.si/) ali mi pišeš na [domen@skomina.si](mailto:domen@skomina.si).
