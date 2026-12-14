@@ -10,10 +10,10 @@ precision highp float;
 precision highp int;
 `;
 
-/** Hub background (#121214) sRGB, linearized in-shader. */
-const BG_SRGB = 'vec3(18.0, 18.0, 20.0) / 255.0';
-/** Light intensity on the hub (skomina spec .ambient-stage opacity 0.6); keep in sync with #fx CSS. */
-const LIGHT_GAIN = '0.6';
+/** Hub background (#0c0d10) sRGB, linearized in-shader. */
+const BG_SRGB = 'vec3(12.0, 13.0, 16.0) / 255.0';
+/** Intensity of the optical spectrum. */
+const LIGHT_GAIN = '1.22';
 
 const COLOR = `
 vec3 srgbToLinear(vec3 c) {
@@ -63,9 +63,20 @@ vec3 sampleEnv(vec3 d) {
   room = mix(room, vec3(0.00002), negZ * aboveFloor);
   float horizon = exp(-abs(dir.y + 0.1) * 22.0) * 0.0012;
   vec3 color = room + vec3(horizon, horizon * 0.96, horizon * 0.9);
-  color += vec3(0.82, 0.84, 0.88) * (panelMask(dir, vec3(-0.82, 0.08, 0.57), vec2(1.35, 1.1), 0.22) * 0.011);
-  color += vec3(1.0, 0.97, 0.91) * (panelMask(dir, vec3(0.0, -0.707, 0.707), vec2(0.38, 0.62), 0.18) * 0.22);
+  color += vec3(0.38, 0.50, 0.87) * (panelMask(dir, vec3(-0.82, 0.08, 0.57), vec2(1.35, 1.1), 0.22) * 0.011);
+  color += vec3(0.20, 0.40, 0.98) * (panelMask(dir, vec3(0.0, -0.707, 0.707), vec2(0.38, 0.62), 0.18) * 0.22);
   color += vec3(0.76, 0.88, 1.0) * (panelMask(dir, vec3(0.612, 0.354, 0.707), vec2(0.5, 0.16), 0.035) * 20.0);
+  // Cool studio strips reflected in the polished facets.
+  float strip = dir.y - dir.x * 0.36;
+  color += vec3(0.045, 0.12, 0.7)*exp(-abs(strip-0.18)*16.0);
+  color += vec3(0.45, 0.64, 1.0)*exp(-abs(strip+0.38)*40.0);
+  color += vec3(0.32, 0.74, 1.0)*exp(-abs(dir.x+0.88)*40.0);
+  vec3 film = 0.5 + 0.5*cos(8.0*dir.y+4.0*dir.x+vec3(0.,2.1,4.2));
+  color += film * exp(-abs(dir.x+dir.y+0.16)*20.0) * 0.21;
+  color += vec3(0.35, 0.62, 1.0)*exp(-abs(dir.y + 0.80)*12.0);
+  color += vec3(0.34, 0.38, 0.88)*exp(-abs(dir.z + 0.21)*7.0);
+  color += vec3(0.06, 0.17, 0.79)*exp(-abs(dir.y + 0.53)*20.);
+  color += vec3(0.43, 0.64, 1.)*exp(-abs(dir.y + 0.59)*100.);
   vec3 mapped = color / (vec3(1.0) + color);
   return srgbToLinear(pow(max(mapped, vec3(0.0)), vec3(1.0 / 2.2))) * ENV_EXPOSURE;
 }
@@ -234,6 +245,9 @@ void main() {
   float panel = smoothstep(0.5, 0.82, lum) * clamp(uRefl * 0.4, 0.0, 0.7) * (0.65 + 0.35 * grazing);
   vec3 glass = max(transmitted * (1.0 - fresnel) + reflected * fresnel, vec3(0.0));
   glass += max(reflected * panel, vec3(0.0));
+  vec3 tint = 0.56 + 0.44*cos(5.5*normal.z + 12.0*view.y + vec3(0.,2.1,4.2));
+  float bevel = 4.0*abs(normal.z)*(1.0-abs(normal.z));
+  glass += (0.25 + 0.75*tint)*pow(bevel, 3.0)*0.43;
   outColor = vec4(dither8(linearToSrgb(shoulder(glass))), 1.0);
 }
 `;
@@ -254,8 +268,6 @@ ${COLOR}
 void main() {
   vec4 l = texture(uLight, gl_FragCoord.xy / uRes);
   vec3 bg = srgbToLinear(${BG_SRGB});
-  // l.rgb is premultiplied (rgb * a), matching the CSS screen-blend fallback.
-  // LIGHT_GAIN mirrors the hub spec's ambient opacity (0.6) and the #fx fallback CSS.
   vec3 light = srgbToLinear(clamp(l.rgb * ${LIGHT_GAIN}, 0.0, 1.0));
   outColor = vec4(1.0 - (1.0 - bg) * (1.0 - light), 1.0);
 }
@@ -268,7 +280,14 @@ uniform vec2 uRes;
 out vec4 outColor;
 ${COLOR}
 void main() {
-  outColor = vec4(dither8(linearToSrgb(texture(uScene, gl_FragCoord.xy / uRes).rgb)), 1.0);
+  vec2 uv = gl_FragCoord.xy / uRes;
+  vec2 edge = min(uv, 1.0 - uv);
+  float mask = smoothstep(0.0, 0.17, min(edge.x, edge.y));
+  // Extract only the light outside the prism. The glass pass supplies the solid silhouette.
+  vec3 base = srgbToLinear(${BG_SRGB});
+  vec3 glow = linearToSrgb(max(vec3(0.), (texture(uScene, uv).rgb - base)/(1. - base)));
+  float alpha = max(max(glow.r, glow.g), glow.b);
+  outColor = vec4(glow, alpha) * mask;
 }
 `;
 

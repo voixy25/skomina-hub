@@ -1,35 +1,24 @@
 # skomina.si
 
-Personal home page of Domen Skomina: a short introduction, a link to the portfolio and contact details, in Slovenian with an English toggle. The background is a glass prism that splits light.
+Osebna stran Domna Skomine s povezavami do portfolia, GitHuba in e-pošte ter z blogom v slovenščini.
 
-**Live:** https://skomina.si
+## Lokalni ogled
 
-## Stack
+V korenski mapi projekta zaženi `python3 -m http.server 8118 --bind 127.0.0.1` in odpri [lokalno stran](http://127.0.0.1:8118/). Vse strani so že ustvarjene, zato za ogled ne potrebuješ Node.js.
 
-- HTML with inline CSS and vanilla JavaScript, no build step
-- WebGL2 and Canvas 2D in plain ES modules, no JavaScript dependencies
-- Geist, Geist Mono and Newsreader from Google Fonts
+## Pisanje bloga
 
-## Run locally
+Enkrat zaženi `npm ci`. V mapi `_blog/` ustvari datoteko z imenom v obliki `LLLL-MM-DD-naslov.md`. Prvi naslov z oznako `#` določa naslov objave. Prvi odstavek je njen povzetek.
 
-    python3 -m http.server 8000
+Po spremembah zaženi `npm run build` in preveri domačo stran ter [kazalo bloga](http://127.0.0.1:8118/blog/). V Git skupaj z izvorno datoteko dodaj tudi spremembe v `blog/`, `index.html` in `sitemap.xml`. Več o obliki in postopku v [navodilih za pisanje](_blog/README.md).
 
-Then open http://localhost:8000. A server is required because the prism is loaded as ES modules.
+## Vzdrževanje
 
-## Structure
+- `index.html` vsebuje slovensko vsebino, metapodatke in strukturirane podatke. Seznam zadnjih objav med oznakama `posts:start` in `posts:end` vzdržuje generator.
+- Ob spremembi besedila na domači strani uskladi tudi slovenski in angleški slovar v `js/hub.js`. Izbira jezika se shrani pod ključem `skomina_lang`. Tipka C v območju kontakta kopira e-poštni naslov.
+- `style.css` določa videz vseh strani. Pisave, znak in nadomestna slika prizme so v `media/`. Pri spremembah osveži parameter `?v=` povezanih datotek, tudi v predlogi bloga.
+- Interaktivna prizma v `js/prism/` temelji na projektu [vgpu](https://github.com/vercel-labs/vgpu) podjetja Vercel. Ohrani [licenco MIT](js/prism/LICENSE-vgpu). Kadar WebGL ni na voljo, se prikaže `media/prism.webp`.
 
-- `index.html` - content, styles, meta tags and JSON-LD
-- `js/hub.js` - language toggle and email copy button
-- `js/prism/` - prism and light rendering
-- `og.png` - social sharing image
-- `404.html`, `robots.txt`, `sitemap.xml`, `CNAME`
+## Objava
 
-Slovenian text appears both in `index.html` and in `js/hub.js`. Change both. `js/hub.js` is cache-busted with a manual `?v=` string in `index.html`.
-
-## Deploy
-
-GitHub Pages publishes the `main` branch to the domain in `CNAME`. A push to `main` goes live. GitHub Pages does not apply the `_headers` file.
-
-## Credits
-
-Most of the prism rendering is ported from [vercel-labs/vgpu](https://github.com/vercel-labs/vgpu) (MIT License, Copyright (c) Vercel, Inc.). See `js/prism/LICENSE-vgpu`.
+GitHub Pages objavi vsebino veje `main` na domeni iz datoteke `CNAME`. Pred potiskom preveri spremembe in lokalni predogled. GitHub Pages prezre datoteko `_headers`.

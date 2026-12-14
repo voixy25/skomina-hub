@@ -7,9 +7,9 @@
 
 const BASE_SIDE = 0.57;
 const DEPTH_UNITS = 0.3;
-const BEVEL_UNITS = 0.008;
-export const CORNER_SEGMENTS = 4;
-export const BEVEL_SEGMENTS = 4;
+const BEVEL_UNITS = 0.018;
+export const CORNER_SEGMENTS = 9;
+export const BEVEL_SEGMENTS = 9;
 export const EDGE_SEGMENTS = 16;
 /** Floats per vertex: position xyz + normal xyz. */
 export const VERTEX_FLOATS = 6;

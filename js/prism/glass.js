@@ -14,9 +14,9 @@ const ABSORPTION_PER_SIDE = Object.freeze([1.0, 1.0, 0.54]);
 const REFERENCE_SIDE = 0.57;
 const CONTEXT_OPTIONS = Object.freeze({
   antialias: true,
-  alpha: false,
-  premultipliedAlpha: false,
-  powerPreference: 'high-performance',
+  alpha: true,
+  premultipliedAlpha: true,
+  powerPreference: 'low-power',
   depth: true,
 });
 

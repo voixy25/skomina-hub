@@ -4,60 +4,35 @@
   var STORAGE_KEY = 'skomina_lang';
   var COPIED_MS = 1600;
   var TOAST_MS = 1800;
-  var LIVE_DELAY_MS = 50;
 
   var SL = Object.freeze({
     docTitle: 'Domen Skomina | spletni razvijalec in študent računalništva',
-    docDesc: 'Domen Skomina je študent računalništva na FRI in samostojni spletni razvijalec iz Slovenije. Povezave do portfolia, GitHuba in e-pošte.',
+    docDesc: 'Domen Skomina je študent računalništva na FRI in samostojni spletni razvijalec iz Slovenije. Portfolio, blog o spletnem razvoju in kontakt.',
     ogAlt: 'Naslovnica skomina.si: Domen Skomina, študent računalništva in samostojni spletni razvijalec',
-    statusAvailable: 'Odprt za projekte',
-    location: 'Ljubljana & Nova Gorica, Slovenija',
-    tagline: 'Študent računalništva (FRI) & samostojni spletni razvijalec. Gradim hitre, dovršene in zanesljive digitalne rešitve.',
-    card1Chip: 'Storitve & Portfolio',
-    card1Desc: 'Osrednji portfolio spletnega razvoja. Pregled projektov, arhitektura rešitev in neposredno naročilo.',
-    tag1: 'Spletna mesta',
-    tag2: 'Oblikovanje',
-    tag3: 'Aplikacije',
-    card1Cta: 'Odpri spletno mesto',
-    card4Chip: 'Stik & Povezave',
-    contactTitle: 'Stopite v stik',
-    contactSub: 'Neposredna komunikacija za nova sodelovanja ali vprašanja.',
-    mailLabel: 'E-pošta',
-    copyTooltip: 'Kopirano!',
+    statusAvailable: 'Na voljo za študentsko delo',
+    tagline: 'Spletni razvijalec in študent računalništva na UL\u00a0FRI. Med tednom živim v Ljubljani, ob vikendih in praznikih pa v Novi Gorici.',
+    skip: 'Preskoči na vsebino',
+    archive: 'Vse objave',
+    motion: 'Animacija prizme',
     toastCopied: 'E-poštni naslov kopiran',
     toastFailed: 'Kopiranje ni uspelo',
     langLabel: 'Izbira jezika',
-    dirLabel: 'Imenik spletnih mest',
-    copyAria: 'Kopiraj e-poštni naslov',
-    githubAria: 'GitHub profil',
-    mailAria: 'Pošlji e-pošto'
+    copyAria: 'Kopiraj e-poštni naslov'
   });
 
   var EN = Object.freeze({
     docTitle: 'Domen Skomina | Web Developer & Computer Science Student',
-    docDesc: 'Domen Skomina, Computer Science student at FRI and independent web developer from Slovenia. Links to portfolio, GitHub and email.',
+    docDesc: 'Domen Skomina, Computer Science student at FRI and independent web developer from Slovenia. Portfolio, web development blog and contact.',
     ogAlt: 'The skomina.si home page: Domen Skomina, Computer Science student and independent web developer',
-    statusAvailable: 'Available for projects',
-    location: 'Ljubljana & Nova Gorica, Slovenia',
-    tagline: 'Computer Science student (FRI) & independent web developer building fast, modern, and reliable digital solutions.',
-    card1Chip: 'Services & Portfolio',
-    card1Desc: 'Main web development portfolio. Project overview, architectural approach, and client onboarding.',
-    tag1: 'Websites',
-    tag2: 'Design',
-    tag3: 'Web Apps',
-    card1Cta: 'Visit site',
-    card4Chip: 'Direct Contact',
-    contactTitle: "Let's connect",
-    contactSub: 'Direct channel for contracts, collaborations, or questions.',
-    mailLabel: 'Email',
-    copyTooltip: 'Copied!',
+    statusAvailable: 'Available for student work',
+    tagline: 'Web developer and computer science student at UL FRI. I live in Ljubljana during the week, and in Nova Gorica on weekends and holidays.',
+    skip: 'Skip to content',
+    archive: 'All posts (Slovenian)',
+    motion: 'Prism animation',
     toastCopied: 'Email address copied',
     toastFailed: 'Copy failed',
     langLabel: 'Language',
-    dirLabel: 'Site directory',
-    copyAria: 'Copy email address',
-    githubAria: 'GitHub profile',
-    mailAria: 'Send an email'
+    copyAria: 'Copy email address'
   });
 
   var I18N = Object.freeze({ sl: SL, en: EN });
@@ -107,6 +82,7 @@
   function applyMeta(lang, data) {
     document.documentElement.lang = lang;
     document.title = data.docTitle;
+    setMeta('meta[property="og:locale:alternate"]', 'content', LOCALES[lang === 'sl' ? 'en' : 'sl']);
     setMeta('meta[name="description"]', 'content', data.docDesc);
     setMeta('meta[property="og:locale"]', 'content', LOCALES[lang]);
     setMeta('meta[property="og:title"]', 'content', data.docTitle);
@@ -168,11 +144,6 @@
 
   function showToast(message) {
     var toast = document.getElementById('toast');
-    var live = document.getElementById('live-region');
-    if (live) {
-      live.textContent = '';
-      window.setTimeout(function () { live.textContent = message; }, LIVE_DELAY_MS);
-    }
     if (!toast) return;
     toast.textContent = message;
     toast.classList.add('show');
