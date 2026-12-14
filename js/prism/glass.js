@@ -3,8 +3,8 @@
  *
  * Raw WebGL2 glass prism renderer (halo spec 5d). No dependencies.
  */
-import { prismMeshData } from './prism-mesh.js';
-import { SHADERS } from './glass-shaders.js';
+import { prismMeshData } from './prism-mesh.js?v=20261214b';
+import { SHADERS } from './glass-shaders.js?v=20261214b';
 import { createProgram, enableFloatTargets, createRenderTarget, deleteRenderTarget } from './gl-util.js';
 
 const IOR = 1.645;
