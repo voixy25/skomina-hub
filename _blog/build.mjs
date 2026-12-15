@@ -68,6 +68,15 @@ for (const path of ['/blog/', ...posts.map(post => post.path)]) {
   }
 }
 
+const postCta = `<section class="cta" aria-label="Kontakt">
+      <p>Razmišljaš o novi spletni strani na Goriškem? Napiši mi in dogovoriva se o obsegu.</p>
+      <div class="links">
+        <a class="primary" href="mailto:domen@skomina.si">Napiši mi
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a href="https://portfolio.skomina.si/">Portfolio</a>
+      </div>
+    </section>`;
 const personRef = { '@type': 'Person', '@id': `${site}/#person`, name: 'Domen Skomina', url: `${site}/` };
 const blogDesc = 'Zapisi Domna Skomine o spletnem razvoju, SEO/GEO optimizaciji in interaktivni grafiki.';
 
@@ -144,6 +153,7 @@ for (const post of posts) {
       <p class="lead">${post.lead}</p>
       ${post.html}
     </article>
+    ${postCta}
   </main>`, 'article', articleMeta);
 }
 

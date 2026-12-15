@@ -29,7 +29,7 @@
 <link rel="icon" href="/favicon.svg?v=20261214" type="image/svg+xml">
 <link rel="icon" href="/favicon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/style.css?v=20261214c">
+<link rel="stylesheet" href="/style.css?v=20261215b">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -76,7 +76,7 @@
       <h1>Domen Skomina</h1>
       <div class="identity">
         <p class="status"><svg class="star" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z"/></svg><span data-i18n="statusAvailable">Na voljo za študentsko delo</span></p>
-        <p class="tagline" data-i18n="tagline">Spletni razvijalec in študent računalništva na UL&nbsp;FRI. Med tednom živim v Ljubljani, ob vikendih in praznikih pa v Novi Gorici.</p>
+        <p class="tagline" data-i18n="tagline">Spletne strani za podjetja v Novi Gorici in okolici: hitre, večjezične, brez težkih predlog. Študiram računalništvo na UL&nbsp;FRI.</p>
       </div>
       <div class="actions">
         <a class="primary" href="https://portfolio.skomina.si/">Portfolio
@@ -84,12 +84,13 @@
         </a>
         <div class="contact-card">
           <a href="mailto:domen@skomina.si" id="email-str">domen@skomina.si</a>
-          <button type="button" id="copy-btn" aria-label="Kopiraj e-poštni naslov" data-i18n-aria="copyAria">
+          <button type="button" id="copy-btn" aria-keyshortcuts="c" aria-label="Kopiraj e-poštni naslov" data-i18n-aria="copyAria">
             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
               <rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M5 16a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/>
             </svg>
             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m3 13 6 6L21 5"/></svg>
           </button>
+          <span class="key-hint" aria-hidden="true">C</span>
           <span id="toast" role="status"></span>
         </div>
       </div>
@@ -132,13 +133,23 @@
   <!-- posts:end -->
       </div>
     </section>
+
+    <section class="cta" aria-label="Kontakt" data-i18n-aria="ctaLabel">
+      <p data-i18n="proof">Zadnji projekt: Vina Skomina, spletna stran v treh jezikih z zemljevidom vinogradov in obrazcem za povpraševanje o degustacijah.</p>
+      <div class="links">
+        <a class="primary" href="mailto:domen@skomina.si"><span data-i18n="ctaMail">Napiši mi</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a href="/blog/prenova-spletne-strani-vina-skomina/" hreflang="sl" data-i18n="proofLink">Preberi zapis</a>
+      </div>
+    </section>
   </main>
 
   <footer class="wrap">
     <span>© <span id="year">2026</span> Domen Skomina</span>
     <a href="mailto:domen@skomina.si">domen@skomina.si</a>
   </footer>
-  <script src="/js/hub.js?v=20261214c" defer></script>
+  <script src="/js/hub.js?v=20261215b" defer></script>
   <script type="module" src="/js/prism/main.js?v=20261214d"></script>
 </body>
 </html>

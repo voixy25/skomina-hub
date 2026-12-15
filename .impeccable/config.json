@@ -21,6 +21,24 @@
         ],
         "createdAt": "2026-11-20T13:21:47.603Z",
         "reason": "spec-mandated: skomina-hub-spec.md section 3 defines .status-dot and .chip-dot box-shadow glows"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-15T21:55:52.913Z",
+        "reason": "Claude triage: #blog and .cta have padding-top clamp(40-72px) above hairline border-top divider"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "style.css"
+        ],
+        "createdAt": "2026-12-15T21:57:59.196Z",
+        "reason": "Claude triage: only match is .reading blockquote 2px left rule in blog prose, pre-existing in HEAD, not a card"
       }
     ]
   }
