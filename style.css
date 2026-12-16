@@ -200,6 +200,12 @@ nav > a:last-child { margin-right: calc(-1 * var(--pad)); }
   font-size: 16px;
 }
 
+.about-item a {
+  color: var(--ink, #fff);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 @media (max-width: 860px) {
   .about-grid {
     grid-template-columns: 1fr;
