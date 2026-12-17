@@ -1,3 +1,9 @@
+---
+seoTitle: "Kako v WebGL nastane trolist · Domen Skomina"
+section: "Računalniška grafika"
+keywords: [WebGL, trolist, računalniška grafika, 3D geometrija, senčenje]
+---
+
 # Kako v WebGL nastane trolist
 
 Za svetlečim vozlom na portfoliu se skriva ena sklenjena krivulja. Kako iz nje nastane površina, na kateri se svetloba preliva med barvami?
@@ -33,4 +39,4 @@ Med sosednjima obročema nastane pas štirikotnikov. Vsakega razdelimo na dva tr
 
 Za odsev potrebujemo smer pogleda in normalo, vektor, ki kaže pravokotno iz površine. Če normalo malenkost zasukamo, se spremeni tudi smer odboja. S ponavljanjem tega zasuka vzdolž cevi dobimo tanke proge, ne da bi morali za vsako dodati nove trikotnike.
 
-Na [portfoliu](https://portfolio.skomina.si/) premakni kazalec čez trolist. Opazuj, kako svetle proge potujejo po površini, ko se vozel obrača.
+Na [portfoliu s projekti iz računalniške grafike](https://portfolio.skomina.si/) premakni kazalec čez trolist in opazuj, kako svetle proge potujejo po površini, ko se vozel obrača. Več zapisov o spletnih projektih in tehničnih podrobnostih najdeš tudi v [arhivu bloga](/blog/).

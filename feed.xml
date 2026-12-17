@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Domen Skomina · Blog</title>
+    <link>https://skomina.si/blog/</link>
+    <description>Zapisi Domna Skomine o izdelavi spletnih strani, SEO/GEO optimizaciji, AI in računalniški grafiki.</description>
+    <language>sl</language>
+    <lastBuildDate>Thu, 17 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <atom:link href="https://skomina.si/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kako sem prenovil spletno stran Vina Skomina</title>
+      <link>https://skomina.si/blog/prenova-spletne-strani-vina-skomina/</link>
+      <guid isPermaLink="true">https://skomina.si/blog/prenova-spletne-strani-vina-skomina/</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Štirje gostje iz Gorice načrtujejo degustacijo vin v Vipavski dolini. Kako jim z eno povezavo pokažem obe možnosti obiska v italijanščini?</description>
+    </item>
+    <item>
+      <title>Digitalni marketing, SEO, GEO in Google AI optimizacija</title>
+      <link>https://skomina.si/blog/digitalni-marketing-seo-geo-google-ai/</link>
+      <guid isPermaLink="true">https://skomina.si/blog/digitalni-marketing-seo-geo-google-ai/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Kako se povezujejo klasični SEO, Google AI Overviews in GEO optimizacija za jezikovne modele ter kako spletno stran pripraviti tehnično in vsebinsko.</description>
+    </item>
+    <item>
+      <title>Izdelava spletnih strani v Novi Gorici: kaj pripraviti pred začetkom</title>
+      <link>https://skomina.si/blog/izdelava-spletnih-strani-nova-gorica/</link>
+      <guid isPermaLink="true">https://skomina.si/blog/izdelava-spletnih-strani-nova-gorica/</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Praktičen vodič za pripravo nove spletne strani v Novi Gorici in na Goriškem: besedila, fotografije, hitrost na telefonu in lokalna vidnost na Googlu.</description>
+    </item>
+    <item>
+      <title>Kako v WebGL nastane trolist</title>
+      <link>https://skomina.si/blog/trolist-webgl/</link>
+      <guid isPermaLink="true">https://skomina.si/blog/trolist-webgl/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Za svetlečim vozlom na portfoliu se skriva ena sklenjena krivulja. Kako iz nje nastane površina, na kateri se svetloba preliva med barvami?</description>
+    </item>
+  </channel>
+</rss>

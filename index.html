@@ -2,18 +2,20 @@
 <html lang="sl">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="content-language" content="sl">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Domen Skomina · Študent računalništva (UL FRI)</title>
 <meta name="description" content="Domen Skomina, študent 2. letnika računalništva na UL FRI iz okolice Nove Gorice. O meni, blog, projekti in kontakt.">
 <meta name="theme-color" content="#0c0d10">
 <link rel="canonical" href="https://skomina.si/">
+<link rel="alternate" type="application/rss+xml" title="Domen Skomina · Blog" href="https://skomina.si/feed.xml">
+<link rel="alternate" type="text/plain" href="/llms.txt">
 <meta property="og:title" content="Domen Skomina · Študent računalništva (UL FRI)">
 <meta property="og:description" content="Domen Skomina, študent 2. letnika računalništva na UL FRI iz okolice Nove Gorice. O meni, blog, projekti in kontakt.">
 <meta property="og:url" content="https://skomina.si/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Domen Skomina">
 <meta property="og:locale" content="sl_SI">
-<meta property="og:locale:alternate" content="en_US">
 <meta property="og:image" content="https://skomina.si/og.png?v=20261214d">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -29,27 +31,66 @@
 <link rel="icon" href="/favicon.svg?v=20261214" type="image/svg+xml">
 <link rel="icon" href="/favicon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/style.css?v=20261216b">
+<link rel="stylesheet" href="/style.css?v=20261217a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://skomina.si/#person",
-  "name": "Domen Skomina",
-  "url": "https://skomina.si/",
-  "jobTitle": "Študent računalništva (UL FRI)",
-  "affiliation": {
-    "@type": "EducationalOrganization",
-    "name": "Univerza v Ljubljani, Fakulteta za računalništvo in informatiko (UL FRI)"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Oševljek / Ljubljana",
-    "addressCountry": "SI"
-  },
-  "sameAs": [
-    "https://github.com/Voixy25",
-    "https://portfolio.skomina.si/"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://skomina.si/#website",
+      "url": "https://skomina.si/",
+      "name": "Domen Skomina",
+      "description": "Domen Skomina, študent 2. letnika računalništva na UL FRI iz okolice Nove Gorice. O meni, blog, projekti in kontakt.",
+      "inLanguage": "sl",
+      "publisher": { "@id": "https://skomina.si/#person" }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://skomina.si/#profilepage",
+      "url": "https://skomina.si/",
+      "name": "Domen Skomina · Študent računalništva (UL FRI)",
+      "inLanguage": "sl",
+      "isPartOf": { "@id": "https://skomina.si/#website" },
+      "mainEntity": { "@id": "https://skomina.si/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://skomina.si/#person",
+      "name": "Domen Skomina",
+      "url": "https://skomina.si/",
+      "image": "https://skomina.si/og.png?v=20261214d",
+      "email": "domen@skomina.si",
+      "description": "Študent 2. letnika računalništva na UL FRI iz Oševljeka pri Novi Gorici.",
+      "jobTitle": "Študent računalništva (UL FRI)",
+      "affiliation": {
+        "@type": "EducationalOrganization",
+        "name": "Univerza v Ljubljani, Fakulteta za računalništvo in informatiko (UL FRI)",
+        "url": "https://www.fri.uni-lj.si/"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Oševljek",
+        "addressRegion": "Goriška",
+        "addressCountry": "SI"
+      },
+      "knowsAbout": [
+        "Računalništvo",
+        "Spletni razvoj",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "SQL",
+        "WebGL",
+        "SEO",
+        "GEO"
+      ],
+      "sameAs": [
+        "https://github.com/Voixy25",
+        "https://portfolio.skomina.si/"
+      ]
+    }
   ]
 }
 </script>
@@ -97,7 +138,7 @@
       </div>
 
       <div class="art">
-        <img src="/media/prism.webp?v=20261214d" width="1200" height="1200" alt="">
+        <img src="/media/prism.webp?v=20261214d" width="1200" height="1200" alt="" fetchpriority="high">
         <canvas id="gl" aria-hidden="true"></canvas>
         <canvas id="fx" hidden aria-hidden="true"></canvas>
         <button type="button" id="motion-toggle" aria-pressed="true" aria-label="Animacija prizme" data-i18n-aria="motion">
@@ -110,7 +151,7 @@
     <section id="o-meni" class="about" aria-labelledby="about-heading">
       <div class="section-head">
         <h2 id="about-heading" data-i18n="aboutHeading">O meni</h2>
-        <a href="https://portfolio.skomina.si/" data-i18n="aboutLink">Portfolio ↗</a>
+        <a href="https://portfolio.skomina.si/" data-i18n="aboutLink">Projekti na portfoliu ↗</a>
       </div>
       <div class="about-grid">
         <div class="about-item">
@@ -123,7 +164,7 @@
         </div>
         <div class="about-item">
           <h3 data-i18n="aboutSetupTitle">Ozadje &amp; oprema</h3>
-          <p><a href="https://www.instagram.com/p/DO_bCw5isq-/" target="_blank" rel="noopener noreferrer" data-i18n="aboutMaturaLink">Zlati maturant</a><span data-i18n="aboutSetupBody">, izkušnje pa sem nabiral na praksah pri Slovenskih železnicah v Novi Gorici in prek Erasmus+ pri Carlos Criado v Córdobi v Španiji. Vsak dan delam na MacBook Pro M4 z JetBrains orodji (IntelliJ IDEA, WebStorm, PyCharm) in terminalom.</span></p>
+          <p><a href="https://www.instagram.com/p/DO_bCw5isq-/" target="_blank" rel="noopener noreferrer" data-i18n="aboutMaturaLink">Zlati maturant</a><span data-i18n="aboutSetupBefore">, izkušnje pa sem nabiral na praksah pri Slovenskih železnicah v Novi Gorici in prek Erasmus+ pri Carlos Criado v Córdobi v Španiji. Doma skrbim za spletno stran družinske kleti </span><a href="https://vina.skomina.si/" data-i18n="aboutVinaLink">Vina Skomina</a><span data-i18n="aboutSetupAfter">, vsak dan pa delam na MacBook Pro M4 z JetBrains orodji (IntelliJ IDEA, WebStorm, PyCharm) in terminalom.</span></p>
         </div>
       </div>
     </section>
@@ -143,12 +184,12 @@
     </a>
     <a class="entry" href="/blog/digitalni-marketing-seo-geo-google-ai/">
       <time datetime="2026-12-14">14. 12. 2026</time>
-      <div><h3>Digitalni marketing, SEO, GEO in Google AI optimizacija</h3><p>Kako delujeta klasični SEO in GEO optimizacija za Google AI ter zakaj sta tehnična podlaga in jasna vsebina osnova za digitalni marketing.</p></div>
+      <div><h3>Digitalni marketing, SEO, GEO in Google AI optimizacija</h3><p>Kako se povezujejo klasični SEO, Google AI Overviews in GEO optimizacija za jezikovne modele ter kako spletno stran pripraviti tehnično in vsebinsko.</p></div>
       <span aria-hidden="true">↗</span>
     </a>
     <a class="entry" href="/blog/izdelava-spletnih-strani-nova-gorica/">
       <time datetime="2026-12-13">13. 12. 2026</time>
-      <div><h3>Izdelava spletnih strani v Novi Gorici: kaj pripraviti pred začetkom</h3><p>Ko naročaš novo spletno stran v Novi Gorici, je največ vredno, da sta obseg in namen jasna že na začetku. Pregled priprave, hitrosti in lokalnega iskanja.</p></div>
+      <div><h3>Izdelava spletnih strani v Novi Gorici: kaj pripraviti pred začetkom</h3><p>Praktičen vodič za pripravo nove spletne strani v Novi Gorici in na Goriškem: besedila, fotografije, hitrost na telefonu in lokalna vidnost na Googlu.</p></div>
       <span aria-hidden="true">↗</span>
     </a>
   </div>
@@ -157,12 +198,12 @@
     </section>
 
     <section class="cta" aria-label="Kontakt" data-i18n-aria="ctaLabel">
-      <p data-i18n="ctaBody">Za sproščen pogovor, kodo ali študentsko sodelovanje mi piši na domen@skomina.si. Če iščeš spletno stran ali poslovni projekt, pa skoči na portfolio.</p>
+      <p data-i18n="ctaBody">Za sproščen pogovor, kodo ali študentsko sodelovanje prek napotnice mi piši na domen@skomina.si. Izbrane projekte najdeš na portfoliu.</p>
       <div class="links">
         <a class="primary" href="mailto:domen@skomina.si"><span data-i18n="ctaMail">Napiši mi</span>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
         </a>
-        <a href="https://portfolio.skomina.si/" data-i18n="ctaPortfolio">Portfolio ↗</a>
+        <a href="https://portfolio.skomina.si/" data-i18n="ctaPortfolio">Ogled portfolia ↗</a>
       </div>
     </section>
   </main>
@@ -171,7 +212,7 @@
     <span>© <span id="year">2026</span> Domen Skomina</span>
     <a href="mailto:domen@skomina.si">domen@skomina.si</a>
   </footer>
-  <script src="/js/hub.js?v=20261216b" defer></script>
+  <script src="/js/hub.js?v=20261217a" defer></script>
   <script type="module" src="/js/prism/main.js?v=20261214d"></script>
 </body>
 </html>

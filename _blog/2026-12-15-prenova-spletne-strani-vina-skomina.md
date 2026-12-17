@@ -1,3 +1,9 @@
+---
+seoTitle: "Prenova spletne strani Vina Skomina · Domen Skomina"
+section: "Študija primera"
+keywords: [Vina Skomina, prenova spletne strani, hreflang, večjezičnost, Schema.org, llms.txt]
+---
+
 # Kako sem prenovil spletno stran Vina Skomina
 
 Štirje gostje iz Gorice načrtujejo degustacijo vin v Vipavski dolini. Kako jim z eno povezavo pokažem obe možnosti obiska v italijanščini?
@@ -5,6 +11,15 @@
 Pri prenovi spletne strani družinske kleti [Vina Skomina](https://vina.skomina.si/) v Oševljeku sem si za preizkus izbral prav ta primer. Predstavljaj si, da se s prijatelji po telefonu dogovarjaš za sobotni izlet. Eden bi šel v klet na vino in narezek, drugi bi se sprehodil še do vinograda in ostal na pici. V skupinski klepet bi rad poslal obe možnosti.
 
 Stran je že imela italijanski prevod, zemljevid vinogradov in obrazec za povpraševanje. Zapletlo se je pri kopiranju povezave.
+
+## Povzetek tehnične prenove
+
+| Področje | Rešitev po prenovi |
+| --- | --- |
+| **Večjezičnost** | Tri vnaprej zgrajene statične različice (SL, EN, IT) s povezavami `hreflang` |
+| **Hitrost in zasebnost** | Pisave in zemljevid Leaflet na isti domeni, zemljevid se naloži šele na klik |
+| **Strukturirani podatki** | Schema.org (`Winery` + `FAQPage`, prebran neposredno iz vidnega besedila) |
+| **AI odkritost (GEO)** | Datoteka [llms.txt](https://vina.skomina.si/llms.txt) in trije strokovni zapisi na blogu kleti |
 
 ## Kaj se je izgubilo pri preusmeritvi
 
@@ -54,7 +69,7 @@ Ko nekdo vpraša Google ali ChatGPT, kje v Vipavski dolini lahko pokusi vino, or
 
 Ista dejstva so zapisana tudi v strukturiranih podatkih Schema.org. Klet je opisana kot `Winery` z naslovom, koordinatami, telefonom in tremi ponudbami s cenami. Vprašanja iz razdelka »Pred prihodom« skripta prebere iz vidnega besedila na strani in jih zapiše kot `FAQPage`. Tako se odgovor v kodi ne more razlikovati od tistega, ki ga vidi gost.
 
-Dodal sem še datoteko [llms.txt](https://vina.skomina.si/llms.txt) s kratkim povzetkom za jezikovne modele in [blog](https://vina.skomina.si/blog/) s tremi zapisi: kako poteka degustacija, kaj so Malvazija, Rebula in Vitovska grganja ter kje rasteta oba vinograda. Na strani ni nobene ocene ali nagrade, ki je klet nima, ker umetna inteligenca rada ponovi tudi napačno trditev.
+Dodal sem še datoteko [llms.txt](https://vina.skomina.si/llms.txt) s kratkim povzetkom za jezikovne modele in [blog](https://vina.skomina.si/blog/) s štirimi zapisi: kako poteka degustacija, kaj so Malvazija, Rebula in Vitovska grganja, kako nastanejo domače suhomesnine ter kje rasteta oba vinograda. Na strani ni nobene ocene ali nagrade, ki je klet nima, ker umetna inteligenca rada ponovi tudi napačno trditev. Kako te korake uporabiti pri drugih spletnih straneh, podrobneje opisujem v vodiču za [SEO, GEO in Google AI optimizacijo](/blog/digitalni-marketing-seo-geo-google-ai/).
 
 Strukturirane podatke lahko preveriš sam. Prilepi naslov strani v [Googlov preizkus obogatenih rezultatov](https://search.google.com/test/rich-results) in poglej, ali najde klet in vprašanja.
 
