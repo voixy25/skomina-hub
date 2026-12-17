@@ -1,26 +1,25 @@
 # Domen Skomina (skomina.si)
 
-> Personal root hub and technical Slovenian blog of Domen Skomina, a 2nd-year Computer Science (VSŠ) student at the University of Ljubljana, Faculty of Computer and Information Science (UL FRI), originally from Oševljek near Nova Gorica, Slovenia.
+> Personal site and Slovenian technical blog of Domen Skomina, a 2nd-year Computer Science (VSŠ) student at the University of Ljubljana, Faculty of Computer and Information Science (UL FRI), from Oševljek near Nova Gorica, Slovenia.
 
 ## Ecosystem
 
-- [skomina.si — Personal Hub & Technical Blog](https://skomina.si/): Background, UL FRI studies, personal interests, contact (`domen@skomina.si`), and educational Slovenian articles on web engineering, WebGL, SEO, and GEO.
-- [portfolio.skomina.si — Student Project Portfolio](https://portfolio.skomina.si/): Selected engineering, web, and computer graphics projects built during studies and personal exploration.
-- [vina.skomina.si — Vina Skomina Family Winery](https://vina.skomina.si/): Multilingual website (SL/EN/IT) for the family winery in Oševljek (Vipava Valley), presenting wine tastings, vineyard map, and booking inquiries.
+- [skomina.si: personal hub and technical blog](https://skomina.si/): Background, UL FRI studies, personal interests, contact (`domen@skomina.si`), and Slovenian articles on web development, WebGL, SEO, and GEO.
+- [portfolio.skomina.si: student project portfolio](https://portfolio.skomina.si/): Selected engineering, web, and computer graphics projects built during studies and personal exploration.
+- [vina.skomina.si: Vina Skomina family winery](https://vina.skomina.si/): Multilingual website (SL/EN/IT) for the family winery in Oševljek (Vipava Valley), presenting wine tastings, a vineyard map, and booking inquiries.
 
-## Collaboration & Legal Note (ZPDZC-1)
+## Collaboration and legal note (ZPDZC-1)
 
-- `skomina.si` is a personal student website and educational technical blog, not a commercial web agency.
-- Collaboration on student software or web projects with Slovenian companies or sole proprietors takes place strictly through official Slovenian student referral (*študentska napotnica*), never as an unregistered commercial service and without public commercial price lists.
+- `skomina.si` is a personal student website and technical blog.
+- Software or web collaboration with Slovenian companies or sole proprietors takes place strictly through an official Slovenian student referral (*študentska napotnica*), without commercial agency offerings or public price lists.
 
-## Blog Articles (Slovenian)
+## Blog articles (Slovenian)
 
 - [Kako sem prenovil spletno stran Vina Skomina](https://skomina.si/blog/prenova-spletne-strani-vina-skomina/): Case study on rebuilding the Vina Skomina family winery site with static SL/EN/IT pages, `hreflang`, self-hosted assets, Schema.org markup, and `llms.txt`.
-- [Digitalni marketing, SEO, GEO in Google AI optimizacija](https://skomina.si/blog/digitalni-marketing-seo-geo-google-ai/): Practical technical guide comparing classic SEO, Google AI Overviews, and Generative Engine Optimization (ChatGPT, Perplexity, Claude) with a concrete checklist.
-- [Izdelava spletnih strani v Novi Gorici: kaj pripraviti pred začetkom](https://skomina.si/blog/izdelava-spletnih-strani-nova-gorica/): Educational checklist and phase breakdown for planning a fast, multilingual website in Nova Gorica and the cross-border Goriška region.
-- [Kako v WebGL nastane trolist](https://skomina.si/blog/trolist-webgl/): Technical walkthrough of building and shading a 3D trefoil knot surface in WebGL with 69,120 triangles.
+- [Digitalni marketing, SEO, GEO in Google AI optimizacija](https://skomina.si/blog/digitalni-marketing-seo-geo-google-ai/): Guide comparing classic SEO, Google AI Overviews, and Generative Engine Optimization (ChatGPT, Gemini, Claude).
+- [Izdelava spletnih strani v Novi Gorici in okolici: kaj pripraviti pred začetkom](https://skomina.si/blog/izdelava-spletnih-strani-nova-gorica/): Checklist and project workflow for planning a fast, multilingual static website in Nova Gorica and the Goriška region.
 
-## Feeds & Discovery
+## Feeds and discovery
 
 - [Blog Index](https://skomina.si/blog/): Full archive of published Slovenian articles.
 - [RSS Feed](https://skomina.si/feed.xml): RSS 2.0 feed of blog posts.

@@ -2,89 +2,71 @@
 seoTitle: "SEO, GEO in Google AI optimizacija · Domen Skomina"
 updated: 2026-12-17
 section: "SEO in GEO"
-keywords: [SEO, GEO, Google AI Overviews, optimizacija spletnih strani, Schema.org, llms.txt, digitalni marketing]
+keywords: [SEO, GEO, Google AI Overviews, Gemini, ChatGPT, Claude, Schema.org, llms.txt, digitalni marketing]
 faq:
-  - q: "Ali GEO zamenja klasični SEO?"
-    a: "Ne. GEO nadgrajuje klasični SEO, ne nadomešča ga. Google AI Overviews in spletni iskalni pogoni jezikovnih modelov še vedno izhajajo iz indeksiranih, hitrih in tehnično urejenih strani. Če iskalnik strani ne more prebrati ali ji ne zaupa, je tudi AI sistemi redkeje navedejo kot vir."
+  - q: "Ali GEO zamenja SEO?"
+    a: "Ne, GEO se opira na klasični SEO. Google AI Overviews, Gemini, ChatGPT in Claude črpajo vire iz indeksiranih strani, ki se hitro naložijo in so tehnično urejene. Če Google strani ne more prebrati, jo tudi umetna inteligenca redko navede kot vir."
   - q: "Ali Google AI Overviews zahteva posebno oznako ali datoteko llms.txt?"
-    a: "Ne. Google navaja, da za prikaz v AI Overviews ni potrebna posebna datoteka ali ločeno besedilo za umetno inteligenco, saj zadostujeta urejen SEO in zanesljiva vsebina za ljudi. Datoteka llms.txt in pregledne tabele pa pomagajo sistemom, kot so ChatGPT, Perplexity in Claude, hitreje povzeti bistvo strani."
+    a: "Ne, za prikaz v Google AI Overviews ne potrebuješ posebne oznake ali datoteke. Zadostujeta urejen tehnični SEO in jasna vsebina na strani. Datoteka llms.txt ter pregledne tabele pa pomagajo orodjem, kot so ChatGPT, Gemini in Claude, da hitreje povzamejo bistvo strani."
   - q: "Kako preverim, ali so strukturirani podatki Schema.org pravilno zapisani?"
-    a: "Naslov strani preveri z Googlovim orodjem Rich Results Test za podprte oblike rezultatov, celotno shemo JSON-LD pa z validatorjem Schema.org. Podatki v kodi se morajo popolnoma ujemati z vidnim besedilom na strani."
-  - q: "Koliko časa traja, da se pokažejo spremembe po tehnični in vsebinski prenovi?"
-    a: "Tehnične popravke, kot so naslovi strani, kanonične povezave in sitemap.xml, Google Search Console običajno zazna v nekaj dneh do nekaj tednih po ponovnem pregledu strani. Stabilnejši premik uvrstitev in citiranja v AI odgovorih sledi v nekaj tednih do nekaj mesecih."
+    a: "Povezavo strani prilepi v Googlov Rich Results Test, celotno shemo JSON-LD pa preveri še z validatorjem Schema.org. Podatki v kodi se morajo ujemati z besedilom, ki ga na strani vidi obiskovalec."
+  - q: "Koliko časa traja, da se pokažejo spremembe po prenovi?"
+    a: "Tehnične popravke, kot so naslovi strani, kanonične povezave in sitemap.xml, Google Search Console običajno zazna v nekaj dneh do nekaj tednih. Premik uvrstitev in pogostejše navajanje v odgovorih umetne inteligence pa se pokažeta šele v nekaj tednih ali mesecih."
 ---
 
 # Digitalni marketing, SEO, GEO in Google AI optimizacija
 
-Kako se povezujejo klasični SEO, Google AI Overviews in GEO optimizacija za jezikovne modele ter kako spletno stran pripraviti tehnično in vsebinsko.
+Kako sem od maturitetne spletne trgovine prišel do SEO in GEO optimizacije ter zakaj jasni podatki na strani štejejo pri Googlu in AI.
 
-**Klasični SEO** skrbi, da iskalniki stran sploh razumejo, indeksirajo in uvrstijo med organske zadetke. **Google AI Overviews** na podlagi obstoječega Googlovega indeksa povzame najbolj zanesljive strani neposredno nad rezultati. **GEO (Generative Engine Optimization)** pa dopolnjuje oboje tako, da orodja, kot so ChatGPT, Perplexity in Claude, iz jasnih, preverljivih odlomkov lažje črpajo dejstva in stran navedejo kot vir.
+S SEO sem se prvič srečal v srednji šoli, ko sem za maturitetni zaključni projekt izdeloval spletno trgovino z gumenotehničnimi izdelki. Z GEO (optimizacijo za iskalnike z umetno inteligenco) pa sem se začel ukvarjati pred kratkim, ko sem v Google Search Console spremljal svoje strani in raziskoval, kako priti do boljših mest med zadetki.
 
-Ko nekdo išče izdelek, storitev ali tehnični odgovor, se pot pogosto začne z vprašanjem v iskalniku ali klepetalniku in se šele nato nadaljuje na tvoji strani. Zato tehnična čistoča kode in jasna struktura besedila vplivata tako na uvrstitev na Googlu kot na to, ali te jezikovni model omeni brez izmišljenih podatkov.
+Lep trenutek je bil, ko sem v Google vpisal „izdelava spletnih strani nova gorica“ in videl, da me je Google Search AI dejansko omenil v svojem odgovoru. Takrat mi je postalo jasno, da danes na strani gledamo oboje: klasično uvrstitev med povezavami (SEO) in to, ali znajo Google AI, Gemini, ChatGPT ali Claude s tvoje strani zanesljivo prebrati, kdo si in kaj delaš (GEO).
 
-## Klasični SEO vs. Google AI Overviews vs. GEO
+## Kako se dopolnjujejo SEO, Google AI in GEO
 
-Čeprav vsi trije pristopi temeljijo na isti kakovostni strani, se razlikujejo po tem, kako izbirajo vire in katera struktura jim najbolj pomaga.
+Ko nekdo danes išče storitev ali izdelek, še vedno pogosto odpre Google in klikne na eno od prvih povezav. Vedno več ljudi pa še pred klikom prebere povzetek Google AI nad zadetki ali vprašanje zastavi neposredno v ChatGPT-ju, Geminiju ali Claudu. Če imaš na strani jasno napisane podatke, pomagaš obema: obiskovalcu, da se hitro znajde, in iskalnikom, da te pravilno razumejo.
 
-| Merilo | Klasični SEO | Google AI Overviews | GEO (ChatGPT, Perplexity, Claude) |
+Vsi trije berejo isto spletno stran, le pri izbiri virov gledajo na različne stvari:
+
+| Merilo | Klasični SEO | Google AI Overviews in Gemini | GEO (ChatGPT, Claude) |
 | --- | --- | --- | --- |
-| **Izbira virov** | Tehnična urejenost, ujemanje z namenom iskanja, notranje povezave in zunanje omembe. | Strani iz Googlovega jedrnega indeksa ter razčlenitev na podvprašanja (*query fan-out*). | Spletno iskanje (`OAI-SearchBot`, `PerplexityBot`), ugled vira in zunanje omembe. |
-| **Kaj pomaga** | Jasen `title`, meta opis, hierarhija `h1`–`h3`, hitrost na telefonu in čisti URL-ji. | Poglobljena pokritost teme, jasno avtorstvo, datumi posodobitev in preverljiva dejstva. | Kratki neposredni odgovori (40–60 besed), primerjalne tabele, pogosta vprašanja in `/llms.txt`. |
-| **Kaj škodi** | Počasen JS, podvojene strani brez `canonical`, natrpani naslovi s ključnimi besedami. | Ločene strani »samo za AI«, umetno drobljenje besedila in splošne fraze brez vsebine. | Ključni podatki skriti v JS, nepreverjene trditve in blokiranje iskalnih botov. |
-| **Merjenje učinka** | Google Search Console (prikazi, kliki, povprečna pozicija, indeksacija). | Search Console za jedrni promet ter ročni pregled poizvedb z AI povzetki. | Ročno testiranje resničnih vprašanj v več ponovitvah ter spremljanje napotitev. |
+| Od kod jemlje vire | Iz indeksiranih strani glede na vsebino, hitrost in povezave. | Iz Googlovega indeksa, kjer vprašanje razdeli na več podvprašanj (*query fan-out*). | Prek iskalnih pajkov (`OAI-SearchBot`, `Claude-SearchBot`) in javnih omemb po spletu. |
+| Kaj pomaga | Jasen `title`, meta opis, naslovi `h1`–`h3`, hitrost na telefonu in čisti URL-ji. | Pokritost teme, jasno avtorstvo, datumi posodobitev in preverljiva dejstva. | Kratki neposredni odgovori, pregledne tabele, pogosta vprašanja in `/llms.txt`. |
+| Kaj zavira vidnost | Počasen JS, podvojene strani brez `canonical` in prenatrpani naslovi. | Ločene strani „samo za AI“ in splošno besedilo brez pravih podatkov. | Podatki, skriti v klikih ali JS modalih, in blokirani iskalni pajki. |
+| Kako meriš učinek | Google Search Console (prikazi, kliki, pozicija, indeksacija). | Google Search Console in ročni pregled poizvedb z AI povzetki. | Večkratno preverjanje vprašanj v orodjih umetne inteligence in spremljanje obiskov s povezav. |
 
-Zahteve v tabeli si ne nasprotujejo: pregledna stran z urejeno kodo pokrije vse tri plasti hkrati.
+## Kaj na strani res deluje
 
-## Tehnični SEO ostaja temelj
+Največ narediš že s tem, da na strani jasno in brez ovinkarjenja napišeš, kdo si, o čem govori stran, kaj ponujaš in kje deluješ. Ko človek ali umetna inteligenca odpre stran, mora takoj najti konkretne podatke, brez splošnih fraz (kot je „ponujamo vrhunske rešitve“), iz katerih nihče ne razbere, kaj dejansko delaš. Pri lokalnih storitvah pomaga tudi, da so ime, naslov, kontakt in opis enaki na spletni strani in na drugih profilih po spletu. Če kdaj uporabljaš tudi plačane oglase na Googlu, Instagramu ali Facebooku, jasna pristajalna stran prinese več povpraševanj, ko oglase ugasneš, pa urejen SEO in GEO še naprej prinašata organski obisk.
 
-Preden razmišljaš o oglasih ali umetni inteligenci, mora stran delovati hitro in brez odvisnosti od težkega JavaScripta za osnovno vsebino. Ko brskalnik ali pajek odpre HTML, naj takoj dobi celotno besedilo, ne prazne lupine, ki čaka na skripte.
+V kodi to pomeni nekaj preprostih pravil, ki jih preverim pri vsakem projektu:
 
-V kodi vsake strani najprej uredi štiri osnove:
+- Celotno besedilo in bistveni podatki morajo biti že v začetnem HTML, še preden se zažene JavaScript.
+- Naslov `<title>` naj bo dolg približno 50–60 znakov, meta opis jedrnat, stran naj ima en `<h1>` in logične podnaslove `<h2>` ter `<h3>`.
+- Kanonična povezava `canonical`, `sitemap.xml` z resničnimi datumi `<lastmod>` in `robots.txt` se morajo ujemati. V `robots.txt` je pametno ločiti iskalne pajke (`OAI-SearchBot`, `Claude-SearchBot`) od pajkov za učenje modelov (`GPTBot`, `ClaudeBot`, `Google-Extended`), da po pomoti ne zapreš spletnega iskanja.
+- Strukturirani podatki `JSON-LD` (`WebSite`, `Person` ali `Organization`, `BlogPosting`, `BreadcrumbList`, `FAQPage`) morajo vedno povzemati enake podatke, kot jih vidi obiskovalec na strani.
+- Kratki neposredni odgovori na začetku razdelkov, tabele in datoteka `/llms.txt` olajšajo branje orodjem, kot so ChatGPT, Gemini in Claude.
 
-- **Naslov in opis:** `<title>` naj ostane znotraj 50–60 znakov brez rezanja v rezultatih, meta `description` pa naj jedrnato povzame vsebino.
-- **Hierarhija in semantika:** en `<h1>` na stran, logični podnaslovi `<h2>` in `<h3>` ter elementi `<main>`, `<article>`, `<nav>` in `<time>`.
-- **Signali za indeksiranje:** natančen `canonical`, posodobljen `sitemap.xml` z resničnimi datumi `<lastmod>` in čista datoteka `robots.txt`.
-- **Razlikovanje botov:** iskalni pajki za spletne odgovore (`OAI-SearchBot`, `PerplexityBot`) imajo drugačno vlogo kot pajki za učenje modelov (`GPTBot`, `ClaudeBot`, `Google-Extended`). Če želiš citiranje v spletnih odgovorih, ne zapri iskalnih botov po pomoti.
+Dober preizkus teh pravil je bila moja prenova konceptne strani družinske kleti [Vina Skomina](https://vina.skomina.si/). Prej se je jezik menjaval šele z JavaScriptom v brskalniku. Po prenovi Python skripta vnaprej zgradi tri ločene HTML strani (SL, EN, IT) z oznakami `hreflang` ter doda datoteko [llms.txt](https://vina.skomina.si/llms.txt). V kodo strani sem dodal še strukturirane podatke Schema.org. To je kratek zapis v ozadju strani, ki iskalnikom in umetni inteligenci v strojno berljivi obliki pove, da gre za vinsko klet (tip `Winery`) z naslovom, koordinatami in opisom ponudbe. Pogosta vprašanja (`FAQPage`) pa skripta pri gradnji prebere neposredno iz vidnega besedila na strani, tako da se odgovor v kodi nikoli ne razlikuje od tistega, ki ga bere obiskovalec. Pisave se nalagajo z iste domene, zemljevid Leaflet pa šele ob kliku. Celoten potek sem opisal v zapisu o [prenovi spletne strani Vina Skomina](/blog/prenova-spletne-strani-vina-skomina/).
 
-## Primer iz prakse: prenova Vina Skomina
-
-Pri prenovi strani družinske kleti [Vina Skomina](https://vina.skomina.si/) v Oševljeku, opisani v zapisu o [prenovi spletne strani Vina Skomina](/blog/prenova-spletne-strani-vina-skomina/), smo reševali prav povezavo med večjezičnostjo, hitrostjo in zanesljivostjo podatkov.
-
-Prejšnja stran je jezik menjala šele z JavaScriptom v brskalniku. Po prenovi Python skripta vnaprej zgradi tri ločene statične HTML različice (SL, EN, IT) s povezavami `hreflang`, tako da iskalnik in jezikovni model takoj prebereta pravi jezik. Pisave tečejo z iste domene, zemljevid Leaflet pa se naloži šele na klik.
-
-V kodo smo dodali strukturirane podatke Schema.org (`Winery` z naslovom, koordinatami, delovnim časom in ponudbami ter `FAQPage`, prebran neposredno iz vidnega besedila) in datoteko [llms.txt](https://vina.skomina.si/llms.txt). Na strani namenoma ni izmišljenih ocen ali nagrad, saj jezikovni modeli ponovijo tudi napačno trditev, če jo najdejo na uradni domeni.
-
-## Praktični kontrolni seznam za SEO in GEO
-
-Pri prenovi ali pripravi spletne strani preveri teh šest korakov:
-
-1. **Odgovor takoj pod naslovom:** pod glavnim naslovom ali pomembnim `<h2>` najprej v 40–60 besedah neposredno odgovori na vprašanje, nato dodaj podrobnosti.
-2. **Strukturirani podatki (`JSON-LD`):** na predstavitveni strani poveži `WebSite`, `Person` ali `Organization`, na blogu `BlogPosting`, `BreadcrumbList` ter ob vidnih vprašanjih še `FAQPage`.
-3. **Tabele in seznami:** za primerjave ali korake uporabi HTML tabelo ali oštevilčen seznam namesto dolgega zida besedila.
-4. **Signali zaupanja (E-E-A-T):** podpiši zapis z imenom avtorja, prikaži datum objave in posodobitve ter dodaj povezave do resničnih projektov.
-5. **Usklajen zunanji odtis:** pri lokalni dejavnosti preveri, ali se ime, naslov, telefon in delovni čas ujemajo s profilom Google Business in drugimi omembami na spletu.
-6. **Povezava z oglasi:** Google oglasi pripeljejo obisk takoj, toda delujejo le, dokler plačuješ za klik. Hitra in jasna pristajalna stran zniža strošek povpraševanja pri oglasih ter hkrati gradi organski promet.
-
-Če novo stran šele načrtuješ, si pred pisanjem besedil poglej še vodnik za [izdelavo spletnih strani v Novi Gorici](/blog/izdelava-spletnih-strani-nova-gorica/).
+Če novo stran šele pripravljaš, si poglej še zapis o [izdelavi spletnih strani v Novi Gorici](/blog/izdelava-spletnih-strani-nova-gorica/).
 
 ## Pogosta vprašanja
 
-### Ali GEO zamenja klasični SEO?
+### Ali GEO zamenja SEO?
 
-Ne. GEO nadgrajuje klasični SEO, ne nadomešča ga. Google AI Overviews in spletni iskalni pogoni jezikovnih modelov še vedno izhajajo iz indeksiranih, hitrih in tehnično urejenih strani. Če iskalnik strani ne more prebrati ali ji ne zaupa, je tudi AI sistemi redkeje navedejo kot vir.
+Ne, GEO se opira na klasični SEO. Google AI Overviews, Gemini, ChatGPT in Claude črpajo vire iz indeksiranih strani, ki se hitro naložijo in so tehnično urejene. Če Google strani ne more prebrati, jo tudi umetna inteligenca redko navede kot vir.
 
 ### Ali Google AI Overviews zahteva posebno oznako ali datoteko llms.txt?
 
-Ne. Google navaja, da za prikaz v AI Overviews ni potrebna posebna datoteka ali ločeno besedilo za umetno inteligenco, saj zadostujeta urejen SEO in zanesljiva vsebina za ljudi. Datoteka llms.txt in pregledne tabele pa pomagajo sistemom, kot so ChatGPT, Perplexity in Claude, hitreje povzeti bistvo strani.
+Ne, za prikaz v Google AI Overviews ne potrebuješ posebne oznake ali datoteke. Zadostujeta urejen tehnični SEO in jasna vsebina na strani. Datoteka `llms.txt` ter pregledne tabele pa pomagajo orodjem, kot so ChatGPT, Gemini in Claude, da hitreje povzamejo bistvo strani.
 
 ### Kako preverim, ali so strukturirani podatki Schema.org pravilno zapisani?
 
-Naslov strani preveri z Googlovim orodjem Rich Results Test za podprte oblike rezultatov, celotno shemo JSON-LD pa z validatorjem Schema.org. Podatki v kodi se morajo popolnoma ujemati z vidnim besedilom na strani.
+Povezavo strani prilepi v Googlov Rich Results Test, celotno shemo JSON-LD pa preveri še z validatorjem Schema.org. Podatki v kodi se morajo ujemati z besedilom, ki ga na strani vidi obiskovalec.
 
-### Koliko časa traja, da se pokažejo spremembe po tehnični in vsebinski prenovi?
+### Koliko časa traja, da se pokažejo spremembe po prenovi?
 
-Tehnične popravke, kot so naslovi strani, kanonične povezave in sitemap.xml, Google Search Console običajno zazna v nekaj dneh do nekaj tednih po ponovnem pregledu strani. Stabilnejši premik uvrstitev in citiranja v AI odgovorih sledi v nekaj tednih do nekaj mesecih.
+Tehnične popravke, kot so naslovi strani, kanonične povezave in `sitemap.xml`, Google Search Console običajno zazna v nekaj dneh do nekaj tednih. Premik uvrstitev in pogostejše navajanje v odgovorih umetne inteligence pa se pokažeta šele v nekaj tednih ali mesecih.
 
----
-
-Če želiš videti konkretne izvedbe iz prakse, si oglej projekte na [portfoliu](https://portfolio.skomina.si/) ali mi za vprašanje oziroma študentsko sodelovanje prek napotnice piši na [domen@skomina.si](mailto:domen@skomina.si).
+Izbrane projekte si lahko ogledaš na [portfoliu](https://portfolio.skomina.si/), za vprašanje ali sodelovanje prek študentske napotnice pa mi piši na [domen@skomina.si](mailto:domen@skomina.si).

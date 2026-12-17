@@ -54,7 +54,7 @@
     aboutSetupBefore: ', internships at Slovenske železnice in Nova Gorica and Carlos Criado in Córdoba, Spain (Erasmus+). At home I maintain the website for our family winery ',
     aboutVinaLink: 'Vina Skomina',
     aboutSetupAfter: '; daily setup: MacBook Pro M4 with JetBrains (IntelliJ IDEA, WebStorm, PyCharm) and the terminal.',
-    ctaBody: 'For a casual chat, code, or student work, email me at domen@skomina.si. Selected projects are over on my portfolio.',
+    ctaBody: 'For a casual chat, code, or student work via referral, email me at domen@skomina.si. Selected projects are on my portfolio.',
     ctaLabel: 'Contact',
     ctaPortfolio: 'View portfolio ↗',
     ctaMail: 'Email me',

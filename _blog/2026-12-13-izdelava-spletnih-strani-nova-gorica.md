@@ -1,85 +1,92 @@
 ---
-seoTitle: "Izdelava spletnih strani Nova Gorica: vodič · Domen Skomina"
+seoTitle: "Izdelava spletnih strani Nova Gorica · Domen Skomina"
 updated: 2026-12-17
 section: "Spletni razvoj"
-keywords: [izdelava spletnih strani Nova Gorica, spletna stran Goriška, večjezična spletna stran, tehnični SEO, študentska napotnica]
+keywords: [izdelava spletnih strani Nova Gorica, spletna stran Goriška, statična spletna stran, večjezična spletna stran, tehnični SEO, študentska napotnica]
 faq:
-  - q: "Kaj je pametno pripraviti, preden se sploh začne pisanje kode?"
-    a: "Najbolj pomagajo jasno določen cilj strani, osnutek besedil po podstraneh, prave fotografije dejavnosti ter podatki o domeni in DNS zapisih. Ko so ti temelji pripravljeni na začetku, pri razvoju ni praznih mest in čakanja."
-  - q: "Koliko časa običajno traja priprava in objava manjše spletne strani?"
-    a: "Ko so besedila in fotografije zbrani, je pregledna predstavitvena stran običajno zgrajena, preizkušena na telefonu in objavljena v enem do treh tednih. Največ zamud ne povzroča koda, temveč naknadno dopolnjevanje vsebine."
+  - q: "Kaj potrebujem pred začetkom izdelave?"
+    a: "Za prvi osnutek nič posebnega, saj ga pripravim iz dostopnih podatkov. Za delujoč prototip pa najbolj pomagajo grob osnutek besedil, prave fotografije ter podatki o domeni in DNS zapisih. Če domene še nimaš, jo lahko uredim tudi jaz."
+  - q: "Koliko časa traja izdelava manjše spletne strani?"
+    a: "Predstavitvena stran je običajno narejena, preizkušena na telefonu in objavljena v enem do treh tednih, ko so besedila in fotografije zbrani. Med tednom potek pospešiva s spletnim klicem, ob vikendih pa se lahko dobiva v živo v Novi Gorici in okolici."
   - q: "Kako poskrbim, da me stranke iz Nove Gorice in okolice najdejo na Googlu?"
-    a: "Kombiniraj jasne naslove in opis storitve z lokacijo na strani ter urejen profil Google Business z natančnim naslovom, delovnim časom in kategorijo. Podatki naj bodo povsod na spletu enaki."
-  - q: "Kako poteka sodelovanje pri spletnem projektu prek študentske napotnice?"
-    a: "Kot redni študent računalništva na UL FRI pri projektih za podjetja ali samostojne podjetnike sodelujem izključno prek uradne študentske napotnice. Naročnik pred začetkom odpre napotnico prek študentskega servisa, nato skupaj določiva obseg, vsebino in časovnico izvedbe."
+    a: "Na strani jasno zapiši, kaj ponujaš in kje deluješ, zraven pa uredi profil Google Business z enakim naslovom, telefonom in delovnim časom. Če imaš goste ali stranke iz Italije, dodaj še samostojno italijansko različico strani."
+  - q: "Kako poteka sodelovanje?"
+    a: "Pri projektih za podjetja in samostojne podjetnike sodelujem prek študentske napotnice. Pred začetkom naročnik odpre napotnico prek študentskega servisa, nato greva skozi osnutek, prototip in objavo."
 ---
 
-# Izdelava spletnih strani v Novi Gorici: kaj pripraviti pred začetkom
+# Izdelava spletnih strani v Novi Gorici in okolici: kaj pripraviti pred začetkom
 
-Praktičen vodič za pripravo nove spletne strani v Novi Gorici in na Goriškem: besedila, fotografije, hitrost na telefonu in lokalna vidnost na Googlu.
+Kaj pripraviti za izdelavo spletne strani v Novi Gorici in okolici: besedila, fotografije, potek dela in zakaj za statično stran brez WordPressa.
 
-Uspešna izdelava spletne strani v Novi Gorici in na Goriškem se začne pred prvo vrstico kode: z jasnim namenom strani, pripravljenimi besedili ter pristnimi fotografijami dejavnosti. Ko je temu dodana lahka koda brez odvečnih vtičnikov, hitra mobilna izkušnja, večjezičnost za obiskovalce iz Italije ter urejen lokalni profil na Googlu, projekt steče gladko in brez zamud.
+Ko se lotevaš nove spletne strani v Novi Gorici in okolici, se delo v praksi najredkeje zatakne pri pisanju kode. Z današnjimi orodji umetne inteligence je koda napisana zelo hitro. Daleč največ časa vzameta priprava besedil in pravih fotografij, na mojih lastnih projektih pa še izbira prave barvne sheme in toka strani. Če pri projektu ni prave vsebine in slik, kot sem hitro videl že na projektu za maturitetno nalogo, v resnici delaš samo približek in še ne prave spletne strani. Ko imaš jasno vizijo, kaj naj stran pove, gre vse ostalo bistveno hitreje.
 
-Veliko projektov se ne zatakne pri tehniki, temveč takrat, ko je ogrodje že postavljeno, potem pa se tedne čaka na fotografije, točne opise ali dostop do domene. Če te dele urediš na začetku, gre izvedba bistveno hitreje.
+## Kaj pripraviti za prototip
 
-## Kontrolni seznam pred začetkom
+Prvi osnutek običajno pripravim že iz javno dostopnih podatkov (ali z začasnimi vsebinami, če teh še ni), da imava pred seboj nekaj konkretnega. Za pravi prototip pa potrebujeva resnične podatke. Največ časa prihraniš, če si vnaprej zbereš nekaj osnovnih stvari:
 
-Preden se začne oblikovanje in pisanje kode, si za predstavitveno stran na Goriškem pripravi naslednjih šest točk:
+- Zapiši glavni cilj strani: ali naj te obiskovalec pokliče, pošlje povpraševanje, prebere ponudbo ali rezervira termin.
+- Pripravi vsaj grob osnutek besedil o tem, kaj ponujaš, kje deluješ in kako poteka delo.
+- Zberi prave fotografije prostora, izdelkov ali dela, saj delujejo precej bolje kot splošne slike s spleta. Za hitro nalaganje jih kasneje stisnem v WebP in opremim z opisi `alt`.
+- Preveri, kje je registrirana domena, kdo ima dostop do DNS nastavitev in ali e-pošta na domeni že deluje. Če domene še nimaš, jo lahko uredim tudi jaz.
+- Razmisli, katere jezike potrebuješ glede na to, od kod prihajajo tvoji obiskovalci.
 
-- **Glavni cilj strani:** odloči se, kaj naj obiskovalec naredi najprej — pokliče, pošlje e-pošto, izpolni obrazec ali rezervira termin.
-- **Konkretna besedila:** namesto splošnih fraz zapiši, kaj delaš, kje na Goriškem deluješ in kako poteka prvi stik.
-- **Pristne fotografije:** prave fotografije prostora, izdelkov ali dela delujejo precej bolje kot generične slike iz spletnih baz. Za splet jih je dobro stisniti v WebP in opremiti z opisi `alt`.
-- **Domena, DNS in e-pošta:** preveri, pri kom je registrirana domena, kdo ima dostop do DNS nastavitev in ali poslovna e-pošta že deluje.
-- **Struktura in jeziki:** na list napiši seznam razdelkov ali podstrani ter določi, katere jezikovne različice potrebuješ.
-- **Google Business profil:** poskrbi, da se ime, naslov, telefon in delovni čas na Googlu ujemajo s podatki na spletni strani.
+## Kako poteka izdelava (1–3 tedne)
 
-## Faze spletnega projekta in vloge
+Manjša predstavitvena stran je običajno končana in objavljena v enem do treh tednih, če so vsebina in fotografije pravočasno na mizi. Med tednom študiram računalništvo v Ljubljani, ob koncih tedna pa sem doma v Oševljeku pri Novi Gorici. Zato se lahko za hiter dogovor dobiva v živo v Novi Gorici in okolici ob vikendih, med tednom pa stvar pospešiva s kratkim spletnim klicem.
 
-Da so pričakovanja jasna od prvega pogovora, pomaga preprost pregled faz od priprave do objave:
+<ol class="workflow" aria-label="Potek izdelave spletne strani">
+  <li>
+    <span class="wf-title">Osnutek</span>
+    <span class="wf-desc">Pripravim začetni predlog postavitve iz dostopnih podatkov, da se na prvem pogovoru pogovarjava ob nečem konkretnem.</span>
+  </li>
+  <li>
+    <span class="wf-title">Uvodni sestanek</span>
+    <span class="wf-desc">Greva čez osnutek, cilje, jezike ter pregledava, katera besedila in slike potrebujeva.</span>
+  </li>
+  <li>
+    <span class="wf-title">Prototip</span>
+    <span class="wf-desc">Postavim delujočo stran z dejanskimi besedili, pravimi slikami, prilagoditvijo za telefon in tehničnim SEO.</span>
+  </li>
+  <li>
+    <span class="wf-title">Sestanek za popravke</span>
+    <span class="wf-desc">Skupaj pregledava prototip na računalniku in telefonu ter zapiševa zadnje popravke.</span>
+  </li>
+  <li>
+    <span class="wf-title">Končni rezultat</span>
+    <span class="wf-desc">Uredim popravke, povežem domeno, potrdilo SSL in oddam zemljevid strani v Google Search Console.</span>
+  </li>
+</ol>
 
-| Faza | Kaj se naredi | Kdo prispeva največ | Rezultat |
-| --- | --- | --- | --- |
-| **1. Priprava in vsebina** | Določitev cilja, strukture podstrani, zbiranje besedil, slik in podatkov o domeni. | Naročnik z vsebino, razvijalec s strukturo vprašanj. | Jasen načrt brez ugibanja. |
-| **2. Dizajn in razvoj** | Tipografija, prilagoditev za telefon in računalnik, čista koda HTML/CSS/JS. | Razvijalec ob sprotnem pregledu osnutkov. | Hitro odzivna stran za resnično vsebino. |
-| **3. Tehnični SEO, GEO in test** | Naslovi `title`, meta opisi, `Schema.org`, `sitemap.xml`, `hreflang` in test na telefonu. | Razvijalec in naročnik pri preverjanju dejstev. | Stran berljiva za iskalnike in AI. |
-| **4. Objava in Search Console** | Povezava domene, SSL certifikat in prijava zemljevida strani v Search Console. | Razvijalec ter lastnik domene pri DNS zapisih. | Stran v indeksu z merljivimi kliki. |
+## Zakaj za statično stran brez WordPressa
 
-## Čezmejni goriški prostor: slovenščina, italijanščina in angleščina
+WordPress je primeren za spletne trgovine in večje strani, kjer več ljudi vsak dan dodaja izdelke ali vsebino. Za klasično predstavitveno stran pa je po navadi nepotrebno kompliciranje. Potrebuje svoj strežnik, podatkovno bazo in redno posodabljanje vtičnikov, ki hitro upočasnijo nalaganje na telefonu.
 
-Nova Gorica leži tik ob meji z Gorico in blizu Vipavske doline, zato pri gostinstvu, turizmu, vinarstvu, nastanitvah in storitvah velik del obiskovalcev išče v italijanščini ali angleščini. Takrat ne zadostuje gumb, ki zamenja besedilo šele z JavaScriptom v brskalniku.
+Čista statična koda (HTML, CSS in lahek JavaScript) teče brez baze in brez odvečne navlake. Gostuje lahko kar na GitHub Pages brez stroškov strežnika, pisave se nalagajo z iste domene, slike pa so stisnjene v WebP. Stran se na telefonu odpre skoraj takoj in kasneje ne zahteva stalnega krpanja vtičnikov.
 
-Vsak jezik naj ima svoj spletni naslov in medsebojne oznake `hreflang`, da Google italijanskemu uporabniku ponudi italijansko stran. Pri prenovi strani družinske kleti [Vina Skomina](https://vina.skomina.si/) v Oševljeku smo pripravili vnaprej zgrajene statične različice v slovenščini, angleščini in italijanščini, kar sem podrobneje opisal v članku o [prenovi spletne strani Vina Skomina](/blog/prenova-spletne-strani-vina-skomina/).
+## Čezmejni goriški prostor in vidnost v Googlu
 
-## Hitrost na telefonu brez težkih predlog
+Nova Gorica in okolica ležita tik ob meji z Italijo in blizu Vipavske doline, zato pri gostilnah, nastanitvah, vinarjih in lokalnih storitvah veliko obiskovalcev iz Italije ter turistov išče v italijanščini ali angleščini, kje jesti, piti ali prenočevati. Takrat gumb, ki zamenja besedilo šele z JavaScriptom v brskalniku, ne zadošča, saj iskalnik potrebuje svoj spletni naslov za vsak jezik.
 
-Velik del obiskovalcev stran odpre na telefonu, pogosto na slabši mobilni povezavi. Če se stran nalaga štiri sekunde zaradi neoptimiziranih slik, zunanjih sledilcev in kopice vtičnikov, veliko obiskovalcev zapre zavihek še pred prvim stavkom.
+Vsaka jezikovna različica naj ima svoj URL in medsebojne oznake `hreflang`, da Google italijanskemu obiskovalcu pokaže italijansko stran. Pri prenovi konceptne strani družinske kleti [Vina Skomina](https://vina.skomina.si/) sem zato vnaprej zgradil statične različice v slovenščini, angleščini in italijanščini. Podrobnosti sem opisal v zapisu o [prenovi spletne strani Vina Skomina](/blog/prenova-spletne-strani-vina-skomina/).
 
-Zato strani raje pišem v čistem HTML, CSS in lahkem JavaScriptu brez težkih predlog. Pisave tečejo z iste domene, slike so stisnjene, kontakti pa vidni takoj. Takšna stran ostane hitra in ne potrebuje stalnega posodabljanja vtičnikov.
-
-## Kako te najdejo v Googlu in AI iskalnikih
-
-Lokalna vidnost se začne pri jasnosti: obiskovalec in iskalnik morata takoj videti, kaj ponujaš in kje deluješ. Ko nekdo vpiše storitev z mestom Nova Gorica ali Gorica, Google preveri glavne naslove, besedilo, strukturirane podatke `Schema.org` in profil Google Business. Več o tem, kako se klasični SEO povezuje z Google AI Overviews in orodji ChatGPT ter Perplexity, preberi v zapisu o [SEO, GEO in Google AI optimizaciji](/blog/digitalni-marketing-seo-geo-google-ai/).
-
-Med tednom študiram računalništvo na UL FRI v Ljubljani, ob koncih tedna pa sem doma v Oševljeku pri Novi Gorici, kjer se je pri pripravi vsebine najlažje dobiti tudi na kratkem pogovoru v živo.
+Enako velja za lokalno vidnost v Googlu in orodjih umetne inteligence (Google AI, Gemini, ChatGPT, Claude): na strani naj bo jasno zapisano, kaj ponujaš in kje deluješ, podatki pa naj se ujemajo z zapisom `Schema.org` in profilom Google Business. Več o tem najdeš v zapisu o [SEO, GEO in Google AI optimizaciji](/blog/digitalni-marketing-seo-geo-google-ai/).
 
 ## Pogosta vprašanja
 
-### Kaj je pametno pripraviti, preden se sploh začne pisanje kode?
+### Kaj potrebujem pred začetkom izdelave?
 
-Najbolj pomagajo jasno določen cilj strani, osnutek besedil po podstraneh, prave fotografije dejavnosti ter podatki o domeni in DNS zapisih. Ko so ti temelji pripravljeni na začetku, pri razvoju ni praznih mest in čakanja.
+Za prvi osnutek nič posebnega, saj ga pripravim iz dostopnih podatkov. Za delujoč prototip pa najbolj pomagajo grob osnutek besedil, prave fotografije ter podatki o domeni in DNS zapisih. Če domene še nimaš, jo lahko uredim tudi jaz.
 
-### Koliko časa običajno traja priprava in objava manjše spletne strani?
+### Koliko časa traja izdelava manjše spletne strani?
 
-Ko so besedila in fotografije zbrani, je pregledna predstavitvena stran običajno zgrajena, preizkušena na telefonu in objavljena v enem do treh tednih. Največ zamud ne povzroča koda, temveč naknadno dopolnjevanje vsebine.
+Predstavitvena stran je običajno narejena, preizkušena na telefonu in objavljena v enem do treh tednih, ko so besedila in fotografije zbrani. Med tednom potek pospešiva s spletnim klicem, ob vikendih pa se lahko dobiva v živo v Novi Gorici in okolici.
 
 ### Kako poskrbim, da me stranke iz Nove Gorice in okolice najdejo na Googlu?
 
-Kombiniraj jasne naslove in opis storitve z lokacijo na strani ter urejen profil Google Business z natančnim naslovom, delovnim časom in kategorijo. Podatki naj bodo povsod na spletu enaki.
+Na strani jasno zapiši, kaj ponujaš in kje deluješ, zraven pa uredi profil Google Business z enakim naslovom, telefonom in delovnim časom. Če imaš goste ali stranke iz Italije, dodaj še samostojno italijansko različico strani.
 
-### Kako poteka sodelovanje pri spletnem projektu prek študentske napotnice?
+### Kako poteka sodelovanje?
 
-Kot redni študent računalništva na UL FRI pri projektih za podjetja ali samostojne podjetnike sodelujem izključno prek uradne študentske napotnice. Naročnik pred začetkom odpre napotnico prek študentskega servisa, nato skupaj določiva obseg, vsebino in časovnico izvedbe.
+Pri projektih za podjetja in samostojne podjetnike sodelujem prek študentske napotnice. Pred začetkom naročnik odpre napotnico prek študentskega servisa, nato greva skozi osnutek, prototip in objavo.
 
----
-
-Če razmišljaš o projektu ali želiš videti konkretne izvedbe, si lahko ogledaš moje dosedanje izdelke na [portfoliu](https://portfolio.skomina.si/) ali mi pišeš na [domen@skomina.si](mailto:domen@skomina.si).
+Dosedanje projekte si lahko ogledaš na [portfoliu](https://portfolio.skomina.si/), za vprašanje ali sodelovanje prek študentske napotnice pa mi piši na [domen@skomina.si](mailto:domen@skomina.si).
