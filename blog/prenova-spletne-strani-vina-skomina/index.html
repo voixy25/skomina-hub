@@ -5,6 +5,7 @@
   <meta charset="utf-8">
   <meta http-equiv="content-language" content="sl">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="preload" href="/js/ds-reveal.js" as="script">
   <title>Prenova spletne strani Vina Skomina · Domen Skomina</title>
   <meta name="description" content="Štirje gostje iz Gorice načrtujejo degustacijo vin v Vipavski dolini. Kako jim z eno povezavo pokažem obe možnosti obiska kleti v italijanskem jeziku?">
   <meta name="author" content="Domen Skomina">
@@ -40,7 +41,13 @@
 <body>
   <a class="skip" href="#main">Preskoči na vsebino</a>
   <header class="wrap bar">
-    <a href="/"><img src="/media/monogram.svg" alt="Domen Skomina" width="60" height="36"></a>
+    <a href="/">
+      <picture>
+        <source media="not all" srcset="/media/ds-reveal.svg">
+        <script src="/js/ds-reveal.js"></script>
+        <img src="/media/monogram.svg" alt="Domen Skomina" width="60" height="36">
+      </picture>
+    </a>
     <nav aria-label="Glavna navigacija">
       <a href="/">Domov</a>
       <a href="https://portfolio.skomina.si/">Portfolio ↗</a>

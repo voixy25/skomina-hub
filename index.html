@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta http-equiv="content-language" content="sl">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preload" href="/js/ds-reveal.js" as="script">
 <title>Domen Skomina · Študent računalništva (UL FRI)</title>
 <meta name="description" content="Sem Domen Skomina, študent računalništva na UL FRI. Oblikujem in izdelujem spletne strani ter z umetno inteligenco avtomatiziram vnos podatkov.">
 <meta name="theme-color" content="#0c0d10">
@@ -97,7 +98,13 @@
 <body>
   <a class="skip" href="#main" data-i18n="skip">Preskoči na vsebino</a>
   <header class="wrap bar">
-    <a class="brand" href="/"><img src="/media/monogram.svg" width="60" height="36" alt="Domen Skomina"></a>
+    <a class="brand" href="/">
+      <picture>
+        <source media="not all" srcset="/media/ds-reveal.svg">
+        <script src="/js/ds-reveal.js"></script>
+        <img src="/media/monogram.svg" width="60" height="36" alt="Domen Skomina">
+      </picture>
+    </a>
     <nav>
       <a href="#o-meni" data-i18n="navAbout">O meni</a>
       <a href="#blog">Blog</a>

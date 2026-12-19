@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 60 36" role="img" aria-labelledby="ds-title">
+  <title id="ds-title">Domen Skomina</title>
+  <defs>
+    <path id="letter-d" fill-rule="evenodd" d="M0 0H13a16 16 0 0 1 0 32H0V0Z M9 8v16h4a8 8 0 0 0 0-16H9Z"/>
+    <g id="letter-s">
+      <!-- Align the clip's reference box with the origin of the entire monogram. -->
+      <rect width="56" height="32" fill="none"/>
+      <path d="M56 0l-4 8H40a2 2 0 0 0 0 4h6a10 10 0 0 1 0 20H21.25a18 18 0 0 0 7.87-8H46a2 2 0 0 0 0-4H40a10 10 0 0 1 0-20Z"/>
+    </g>
+    <linearGradient id="prism" gradientUnits="userSpaceOnUse" x1="0" x2="56" y1="32" y2="0">
+      <stop stop-color="#9586ff"/>
+      <stop offset=".33" stop-color="#87afff"/>
+      <stop offset=".56" stop-color="#86ecea"/>
+      <stop offset=".78" stop-color="#ffdc90"/>
+      <stop offset="1" stop-color="#ff96ad"/>
+    </linearGradient>
+  </defs>
+  <style>
+    /* Move the edge around each bend in the mark's own 56 × 32 coordinates. */
+    @keyframes draw-d {
+      0%   {clip-path:polygon(-1px 33px,9px 33px,9px 33px,9px 33px,9px 33px,9px 33px,9px 33px,-1px 33px)}
+      30%  {clip-path:polygon(-1px 33px,9px 33px,9px 16px,9px 16px,9px 16px,9px 16px,9px -1px,-1px -1px)}
+      40%  {clip-path:polygon(-1px 33px,9px 33px,9px 16px,13px 16px,13px 16px,13px -1px,13px -1px,-1px -1px)}
+      55%  {clip-path:polygon(-1px 33px,9px 33px,9px 16px,13px 16px,13px 16px,30px -1px,30px -1px,-1px -1px)}
+      68%  {clip-path:polygon(-1px 33px,9px 33px,9px 16px,13px 16px,13px 16px,30px 16px,30px -1px,-1px -1px)}
+      80%  {clip-path:polygon(-1px 33px,9px 33px,9px 16px,13px 16px,30px 33px,30px 33px,30px -1px,-1px -1px)}
+      93%  {clip-path:polygon(-1px 33px,9px 33px,9px 16px,13px 16px,13px 33px,30px 33px,30px -1px,-1px -1px)}
+      100% {clip-path:polygon(-1px 33px,9px 33px,9px 16px,9px 16px,9px 33px,30px 33px,30px -1px,-1px -1px)}
+    }
+    @keyframes draw-s {
+      0%   {clip-path:polygon(20px 33px,20px 33px,20px 22px,20px 22px,20px 22px,20px 22px,20px 22px,20px 22px,20px 22px,20px 22px)}
+      24%  {clip-path:polygon(20px 33px,46px 33px,46px 33px,46px 33px,46px 22px,46px 22px,46px 22px,46px 22px,46px 22px,20px 22px)}
+      36%  {clip-path:polygon(20px 33px,57px 33px,57px 22px,57px 22px,46px 22px,46px 22px,46px 22px,46px 22px,46px 22px,20px 22px)}
+      49%  {clip-path:polygon(20px 33px,57px 33px,57px 10px,46px 10px,46px 10px,46px 10px,46px 10px,46px 22px,46px 22px,20px 22px)}
+      57%  {clip-path:polygon(20px 33px,57px 33px,57px 10px,40px 10px,40px 10px,40px 10px,40px 10px,40px 22px,40px 22px,20px 22px)}
+      70%  {clip-path:polygon(20px 33px,57px 33px,57px 10px,40px 10px,40px 10px,29px 10px,29px 10px,29px 22px,29px 22px,20px 22px)}
+      82%  {clip-path:polygon(20px 33px,57px 33px,57px 10px,40px 10px,40px -1px,29px -1px,29px 10px,29px 22px,29px 22px,20px 22px)}
+      100% {clip-path:polygon(20px 33px,57px 33px,57px 10px,57px 10px,57px -1px,29px -1px,29px 10px,29px 22px,29px 22px,20px 22px)}
+    }
+    @keyframes clear-prism {from {opacity:1} to {opacity:0}}
+    .accent {opacity:0}
+    @media (prefers-reduced-motion:no-preference) {
+      .d {animation:draw-d 500ms linear backwards}
+      .s {animation:draw-s 500ms linear 400ms backwards}
+      .white {animation-delay:80ms}
+      .s.white {animation-delay:480ms}
+      .accent {animation:clear-prism 150ms cubic-bezier(.23,1,.32,1) 980ms backwards}
+    }
+  </style>
+  <g transform="matrix(.96 0 -.19 1 6.1 2)" fill="#fff">
+    <g class="accent" fill="url(#prism)">
+      <g class="d"><use href="#letter-d"/></g>
+      <g class="s"><use href="#letter-s"/></g>
+    </g>
+    <g class="d white"><use href="#letter-d"/></g>
+    <g class="s white"><use href="#letter-s"/></g>
+  </g>
+</svg>
