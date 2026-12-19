@@ -423,6 +423,8 @@ footer::before {
 @media (max-width: 650px) {
   :root { --bar-h: 76px; }
   .bar img { width: 50px; }
+  .bar > a { min-width: 40px; }
+  .bar nav { flex-wrap: wrap; justify-content: flex-end; }
   nav { font-size: 14px; }
   .languages { font-size: 12px; }
   .intro {
@@ -431,10 +433,10 @@ footer::before {
     padding-top: 24px;
   }
   .intro h1 { font-size: min(23vw, 112px); line-height: .84; }
-  .art { width: min(109%, 420px); margin-block: -3% 2%; }
-  #motion-toggle { right: 4%; bottom: 0; }
+  .art { width: min(94%, clamp(160px, 100svh - 450px, 380px)); margin-block: -3% 4%; }
+  #motion-toggle { right: calc((100% - 90vw) / 2); bottom: -6px; }
   .tagline { margin-top: 10px; }
-  .actions { justify-self: start; display: flex; flex-wrap: wrap; align-items: center; margin-top: 24px; font-size: 14px; gap: 10px 18px; }
+  .actions { justify-self: stretch; display: flex; flex-wrap: wrap; align-items: center; margin-top: 24px; font-size: 14px; gap: 10px 18px; }
   .actions .primary { padding-inline: 22px 18px; min-height: 54px; gap: 12px; }
   .contact-card { margin-inline: 0 -8px; }
   .entry { grid-template-columns: minmax(0, 1fr) auto; gap: 10px; padding-block: 24px; }
@@ -442,6 +444,10 @@ footer::before {
   .entry span { font-size: 21px; }
   .section-head a { font-size: 14px; gap: 6px; }
   footer { margin-top: 20px; font-size: 13px; }
+}
+@media (max-width: 355px) {
+  .bar img { width: 40px; }
+  .bar nav a svg { display: none; }
 }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }

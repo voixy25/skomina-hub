@@ -1,17 +1,17 @@
 # Domen Skomina (skomina.si)
 
-> Personal site and Slovenian technical blog of Domen Skomina, a 2nd-year Computer Science (VSŠ) student at the University of Ljubljana, Faculty of Computer and Information Science (UL FRI), from Oševljek near Nova Gorica, Slovenia.
+> Personal site and Slovenian technical blog of Domen Skomina, a 2nd-year Computer Science (VSŠ) student at the University of Ljubljana, Faculty of Computer and Information Science (UL FRI).
 
 ## Ecosystem
 
-- [skomina.si: personal hub and technical blog](https://skomina.si/): Background, UL FRI studies, personal interests, contact (`domen@skomina.si`), and Slovenian articles on web development, WebGL, SEO, and GEO.
-- [portfolio.skomina.si: student project portfolio](https://portfolio.skomina.si/): Selected engineering, web, and computer graphics projects built during studies and personal exploration.
+- [skomina.si: personal hub and technical blog](https://skomina.si/): Domen designs websites and applications. He can also build tools that use AI to extract booking dates and guest counts from emails for review in a spreadsheet. His Slovenian blog covers web development, SEO and GEO.
+- [portfolio.skomina.si: student project portfolio](https://portfolio.skomina.si/): Selected websites, applications and university projects.
 - [vina.skomina.si: Vina Skomina family winery](https://vina.skomina.si/): Multilingual website (SL/EN/IT) for the family winery in Oševljek (Vipava Valley), presenting wine tastings, a vineyard map, and booking inquiries.
 
 ## Collaboration and legal note (ZPDZC-1)
 
 - `skomina.si` is a personal student website and technical blog.
-- Software or web collaboration with Slovenian companies or sole proprietors takes place strictly through an official Slovenian student referral (*študentska napotnica*), without commercial agency offerings or public price lists.
+- Domen works with companies and sole traders across Slovenia through the student work referral system (*študentska napotnica*).
 
 ## Blog articles (Slovenian)
 

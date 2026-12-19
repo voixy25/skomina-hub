@@ -283,7 +283,7 @@ for (const path of ['/blog/', ...posts.map(post => post.path)]) {
 }
 
 const postCta = `<section class="cta" aria-label="Kontakt">
-      <p>Imaš vprašanje o zapisu ali te zanima sodelovanje prek študentske napotnice? Piši mi na ${email} ali si oglej projekte na portfoliu.</p>
+      <p>Imaš vprašanje o tem zapisu? Piši mi na ${email}. Če te zanima sodelovanje, lahko delam prek študentske napotnice.</p>
       <div class="links">
         <a class="primary" href="mailto:${email}">Napiši mi
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
@@ -292,7 +292,7 @@ const postCta = `<section class="cta" aria-label="Kontakt">
       </div>
     </section>`;
 const personRef = { '@type': 'Person', '@id': `${site}/#person`, name: 'Domen Skomina', url: `${site}/` };
-const blogDesc = 'Zapisi Domna Skomine o izdelavi spletnih strani, SEO in GEO optimizaciji ter računalniški grafiki.';
+const blogDesc = 'Pišem o tem, kako sem prenovil spletno stran naše kleti, kaj pripraviti pred izdelavo strani in kako jo najdejo iskalniki.';
 const blogDocTitle = 'Blog o spletnem razvoju, SEO in GEO · Domen Skomina';
 
 page('/blog/', escape(blogDocTitle), escape(blogDesc),
@@ -421,8 +421,9 @@ writeFileSync('index.html', home.replace(region, (_, start, end) =>
   `${start}\n  ${list(posts.slice(0, 3), 'h3')}\n  ${end}`));
 
 const latestDate = posts.reduce((max, post) => (post.updated > max ? post.updated : max), '') || undefined;
+const profileUpdated = '2026-12-19';
 const sitemapEntries = [
-  { path: '/', lastmod: latestDate },
+  { path: '/', lastmod: latestDate > profileUpdated ? latestDate : profileUpdated },
   { path: '/blog/', lastmod: latestDate },
   ...posts.map(post => ({ path: post.path, lastmod: post.updated }))
 ];
